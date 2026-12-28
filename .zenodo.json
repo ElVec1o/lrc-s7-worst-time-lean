@@ -1,0 +1,9 @@
+{
+  "title": "Lean 4 kernel replay of the 49 machine statements behind S_7 = 26433/17672 for the worst first lonely time of seven runners",
+  "upload_type": "software",
+  "description": "<p>Lean 4.30.0 with Mathlib accepts, with only the standard axioms and no hypotheses on the 49 machine statements, the theorem <code>Delta5.WorstTime.S7R.dubatsS_seven_eq_X : Bridge.dubatsS 7 = 26433/17672</code> on GitHub CI (final job run 52293637132 of the CI repository; chunk runs 52160712006 and 52257337544): 6,302 parts, 20,114,769 leaves kernel-replayed with one ledger line per part, 12 corrupted slices rejected and 4 untouched accepted, about 137 job-hours. Here <code>Bridge.dubatsS k = worstTime (k-1) (1/(k+1))</code>; Dubats' sequence S_k corresponds to this definition (dictionary only).</p><p>Verified in Lean modulo: the reading of worstTime 6 (1/8) as Dubats' S_7 is a reading of definitions; the N_5 = 2 and N_6 = 2 inputs are taken from earlier replays (compiled oleans, hash-pinned, not recompiled); earlier-seat Lean pieces (tiles Lemma U and W_3, slab lemma, cover table, lower bound TLB D6) are carried over unchanged; Rust-generated statements and generators were reviewed by working sessions, not by Lean (every certificate fact is re-checked by the kernel). The record archives the source zip; certificate streams and closure files are assets of the GitHub release. The Lean text, generators and prose were produced by Anthropic's Claude models under the direction of the author. Not peer reviewed.</p>",
+  "creators": [ { "name": "Bonfioli, Vico" } ],
+  "license": "Apache-2.0",
+  "keywords": ["lonely runner conjecture", "worst lonely time", "Lean 4", "kernel-checked certificates"],
+  "access_right": "open"
+}

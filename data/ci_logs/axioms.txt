@@ -1,0 +1,4 @@
+'Delta5.WorstTime.S7R.Ck.hunit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Delta5.WorstTime.S7R.Ck.hslab' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Delta5.WorstTime.S7R.dubatsS_seven_eq_X_of_lists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Delta5.WorstTime.S7R.dubatsS_seven_eq_X' depends on axioms: [propext, Classical.choice, Quot.sound]

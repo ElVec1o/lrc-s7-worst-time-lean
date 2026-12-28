@@ -1,0 +1,8 @@
+/lean/.lake/
+/out/
+/dl/
+/streams/
+/gen/target/
+__pycache__/
+/lean/LRSpectrumFull/Delta5/WorstTime/S7R/E/
+/lean/LRSpectrumFull/Delta5/WorstTime/S7R/Glue.lean

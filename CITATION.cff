@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this record, please cite it as below, and credit Dubats for the sequence S_k."
+title: "Lean 4 kernel replay of the 49 machine statements behind S_7 = 26433/17672 for the worst first lonely time of seven runners"
+abstract: >-
+  Lean 4 (standard axioms only) accepts Delta5.WorstTime.S7R.dubatsS_seven_eq_X : Bridge.dubatsS 7 = 26433/17672 with no hypotheses
+  on the 49 machine statements, on GitHub CI: 6,302 parts, 20,114,769 leaves kernel-replayed, one ledger line per part, about 137 job-hours.
+  Verified in Lean modulo: the reading of worstTime 6 (1/8) as Dubats' S_7 (definition level), the N_5 = 2 and N_6 = 2 inputs taken from
+  earlier replays, earlier-seat Lean pieces carried over unchanged, Rust-generated statements reviewed by working sessions and not by Lean.
+  The Lean text, generators and prose were produced by Anthropic's Claude models under the direction of the author; not peer reviewed.
+authors:
+  - family-names: Bonfioli
+    given-names: Vico
+    alias: ElVec1o
+license: Apache-2.0
+version: 1.0.0
+date-released: 2026-12-29
+repository-code: "https://github.com/ElVec1o/lrc-s7-worst-time-lean"
+keywords:
+  - lonely runner conjecture
+  - worst lonely time
+  - Lean 4
+  - kernel-checked certificates

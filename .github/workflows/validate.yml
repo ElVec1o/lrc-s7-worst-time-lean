@@ -1,0 +1,25 @@
+# Light validation (no Lean): ledger counts, Lean source hashes, axioms and final-job log. Heavy replay is s7-replay.yml (dispatch only).
+name: validate
+on: [push, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: manifests
+        run: |
+          set -e
+          n=$(wc -l < data/manifests/ledger-chunks.tsv | tr -d ' '); [ "$n" = 6302 ] || { echo "chunk ledger rows $n"; exit 1; }
+          p=$(awk -F'\t' 'NR>1{s+=$7} END{print s}' data/statements.tsv); [ "$p" = 6302 ] || { echo "statement parts $p"; exit 1; }
+          k=$(awk -F'\t' 'NR>1{s+=$8} END{print s}' data/statements.tsv); [ "$k" = 20114769 ] || { echo "leaves $k"; exit 1; }
+          [ "$(awk -F'\t' 'NR>1&&$1=="unit"' data/statements.tsv | wc -l | tr -d ' ')" = 16 ]
+          [ "$(awk -F'\t' 'NR>1&&$1=="slab"' data/statements.tsv | wc -l | tr -d ' ')" = 33 ]
+          [ "$(wc -l < data/STREAMS_ARCHIVES.sha256 | tr -d ' ')" = 50 ]
+          [ "$(wc -l < data/N6CLOSURE_PARTS.sha256 | tr -d ' ')" = 10 ]
+          sha256sum -c data/manifests/lean_sources.sha256 | grep -v ': OK$' && exit 1 || true
+          [ "$(grep -c 'depends on axioms: \[propext, Classical.choice, Quot.sound\]' data/ci_logs/axioms.txt)" = 4 ]
+          grep -q "FINAL PASS" data/ci_logs/final_job_run52293637132.log
+          grep -q "CONTROLS PASS: 12 corrupted slices rejected" data/ci_logs/final_job_run52293637132.log
+          echo "validate OK"

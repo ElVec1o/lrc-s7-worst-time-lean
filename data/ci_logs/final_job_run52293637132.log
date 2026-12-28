@@ -1,0 +1,744 @@
+final	Set up job	﻿2026-12-28T12:20:11.8096741Z Current runner version: '2.338.2'
+final	Set up job	2026-12-28T12:20:11.8115461Z ##[group]Runner Image Provisioner
+final	Set up job	2026-12-28T12:20:11.8116303Z Hosted Compute Agent
+final	Set up job	2026-12-28T12:20:11.8116784Z Version: 20261111.635
+final	Set up job	2026-12-28T12:20:11.8117458Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+final	Set up job	2026-12-28T12:20:11.8118142Z Build Date: 2026-11-11T01:49:01Z
+final	Set up job	2026-12-28T12:20:11.8118703Z Worker ID: {64a99294-1cea-40d0-bbba-266f635df114}
+final	Set up job	2026-12-28T12:20:11.8119288Z Region: westus3
+final	Set up job	2026-12-28T12:20:11.8119756Z Cloud: Azure
+final	Set up job	2026-12-28T12:20:11.8120198Z ##[endgroup]
+final	Set up job	2026-12-28T12:20:11.8121341Z ##[group]Operating System
+final	Set up job	2026-12-28T12:20:11.8121876Z Ubuntu
+final	Set up job	2026-12-28T12:20:11.8122305Z 24.04.5
+final	Set up job	2026-12-28T12:20:11.8122732Z LTS
+final	Set up job	2026-12-28T12:20:11.8123150Z ##[endgroup]
+final	Set up job	2026-12-28T12:20:11.8123637Z ##[group]Runner Image
+final	Set up job	2026-12-28T12:20:11.8124122Z Image: ubuntu-24.04
+final	Set up job	2026-12-28T12:20:11.8124808Z Version: 20261129.29.1
+final	Set up job	2026-12-28T12:20:11.8125738Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261129.29/images/ubuntu/Ubuntu2404-Readme.md
+final	Set up job	2026-12-28T12:20:11.8127418Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261129.29
+final	Set up job	2026-12-28T12:20:11.8128387Z ##[endgroup]
+final	Set up job	2026-12-28T12:20:11.8129439Z ##[group]GITHUB_TOKEN Permissions
+final	Set up job	2026-12-28T12:20:11.8131371Z Actions: read
+final	Set up job	2026-12-28T12:20:11.8131863Z Contents: read
+final	Set up job	2026-12-28T12:20:11.8132348Z Metadata: read
+final	Set up job	2026-12-28T12:20:11.8132825Z ##[endgroup]
+final	Set up job	2026-12-28T12:20:11.8134482Z Secret source: Actions
+final	Set up job	2026-12-28T12:20:11.8135192Z Cache mode: write
+final	Set up job	2026-12-28T12:20:11.8135763Z Prepare workflow directory
+final	Set up job	2026-12-28T12:20:11.8595580Z Prepare all required actions
+final	Set up job	2026-12-28T12:20:11.8653134Z Getting action download info
+final	Set up job	2026-12-28T12:20:12.2959080Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+final	Set up job	2026-12-28T12:20:12.4521287Z Download action repository 'actions/download-artifact@v4' (SHA:d3f86a106a0bac45b974a628896c90dbdf5c8093)
+final	Set up job	2026-12-28T12:20:13.0604805Z Download action repository 'actions/upload-artifact@v4' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+final	Set up job	2026-12-28T12:20:13.3219583Z Complete job name: final
+final	Run actions/checkout@v4	﻿2026-12-28T12:20:13.3850375Z ##[group]Run actions/checkout@v4
+final	Run actions/checkout@v4	2026-12-28T12:20:13.3851177Z with:
+final	Run actions/checkout@v4	2026-12-28T12:20:13.3851695Z   repository: ElVec1o/lrc-s7-lean-replay
+final	Run actions/checkout@v4	2026-12-28T12:20:13.3855401Z   token: ***
+final	Run actions/checkout@v4	2026-12-28T12:20:13.3855893Z   ssh-strict: true
+final	Run actions/checkout@v4	2026-12-28T12:20:13.3856373Z   ssh-user: git
+final	Run actions/checkout@v4	2026-12-28T12:20:13.3856873Z   persist-credentials: true
+final	Run actions/checkout@v4	2026-12-28T12:20:13.3857592Z   clean: true
+final	Run actions/checkout@v4	2026-12-28T12:20:13.3858145Z   sparse-checkout-cone-mode: true
+final	Run actions/checkout@v4	2026-12-28T12:20:13.3858714Z   fetch-depth: 1
+final	Run actions/checkout@v4	2026-12-28T12:20:13.3859190Z   fetch-tags: false
+final	Run actions/checkout@v4	2026-12-28T12:20:13.3859684Z   show-progress: true
+final	Run actions/checkout@v4	2026-12-28T12:20:13.3860165Z   lfs: false
+final	Run actions/checkout@v4	2026-12-28T12:20:13.3860637Z   submodules: false
+final	Run actions/checkout@v4	2026-12-28T12:20:13.3861155Z   set-safe-directory: true
+final	Run actions/checkout@v4	2026-12-28T12:20:13.3861673Z   allow-unsafe-pr-checkout: false
+final	Run actions/checkout@v4	2026-12-28T12:20:13.3862398Z env:
+final	Run actions/checkout@v4	2026-12-28T12:20:13.3865858Z   GH_TOKEN: ***
+final	Run actions/checkout@v4	2026-12-28T12:20:13.3866384Z   STREAMS_TAG: streams-v1
+final	Run actions/checkout@v4	2026-12-28T12:20:13.3866909Z   TESTFLAG: 
+final	Run actions/checkout@v4	2026-12-28T12:20:13.3867464Z ##[endgroup]
+final	Run actions/checkout@v4	2026-12-28T12:20:13.5816454Z Syncing repository: ElVec1o/lrc-s7-lean-replay
+final	Run actions/checkout@v4	2026-12-28T12:20:13.5819459Z ##[group]Getting Git version info
+final	Run actions/checkout@v4	2026-12-28T12:20:13.5820857Z Working directory is '/home/runner/work/lrc-s7-lean-replay/lrc-s7-lean-replay'
+final	Run actions/checkout@v4	2026-12-28T12:20:13.5822612Z [command]/usr/bin/git version
+final	Run actions/checkout@v4	2026-12-28T12:20:13.5872401Z git version 2.56.1
+final	Run actions/checkout@v4	2026-12-28T12:20:13.5888605Z ##[endgroup]
+final	Run actions/checkout@v4	2026-12-28T12:20:13.5900241Z Temporarily overriding HOME='/home/runner/work/_temp/0ba227f6-c14d-40f3-a051-93eeb34befa0' before making global git config changes
+final	Run actions/checkout@v4	2026-12-28T12:20:13.5902422Z Adding repository directory to the temporary git global config as a safe directory
+final	Run actions/checkout@v4	2026-12-28T12:20:13.5904872Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/lrc-s7-lean-replay/lrc-s7-lean-replay
+final	Run actions/checkout@v4	2026-12-28T12:20:13.5941084Z Deleting the contents of '/home/runner/work/lrc-s7-lean-replay/lrc-s7-lean-replay'
+final	Run actions/checkout@v4	2026-12-28T12:20:13.5943637Z ##[group]Initializing the repository
+final	Run actions/checkout@v4	2026-12-28T12:20:13.5945937Z [command]/usr/bin/git init /home/runner/work/lrc-s7-lean-replay/lrc-s7-lean-replay
+final	Run actions/checkout@v4	2026-12-28T12:20:13.6026166Z hint: Using 'master' as the name for the initial branch. This default branch name
+final	Run actions/checkout@v4	2026-12-28T12:20:13.6027975Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+final	Run actions/checkout@v4	2026-12-28T12:20:13.6029382Z hint: to use in all of your new repositories, which will suppress this warning,
+final	Run actions/checkout@v4	2026-12-28T12:20:13.6030970Z hint: call:
+final	Run actions/checkout@v4	2026-12-28T12:20:13.6031921Z hint:
+final	Run actions/checkout@v4	2026-12-28T12:20:13.6032919Z hint: 	git config --global init.defaultBranch <name>
+final	Run actions/checkout@v4	2026-12-28T12:20:13.6034021Z hint:
+final	Run actions/checkout@v4	2026-12-28T12:20:13.6035124Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+final	Run actions/checkout@v4	2026-12-28T12:20:13.6036671Z hint: 'development'. The just-created branch can be renamed via this command:
+final	Run actions/checkout@v4	2026-12-28T12:20:13.6038316Z hint:
+final	Run actions/checkout@v4	2026-12-28T12:20:13.6039149Z hint: 	git branch -m <name>
+final	Run actions/checkout@v4	2026-12-28T12:20:13.6040110Z hint:
+final	Run actions/checkout@v4	2026-12-28T12:20:13.6041278Z hint: Disable this message with "git config set advice.defaultBranchName false"
+final	Run actions/checkout@v4	2026-12-28T12:20:13.6043218Z Initialized empty Git repository in /home/runner/work/lrc-s7-lean-replay/lrc-s7-lean-replay/.git/
+final	Run actions/checkout@v4	2026-12-28T12:20:13.6046467Z [command]/usr/bin/git remote add origin https://github.com/ElVec1o/lrc-s7-lean-replay
+final	Run actions/checkout@v4	2026-12-28T12:20:13.6082918Z ##[endgroup]
+final	Run actions/checkout@v4	2026-12-28T12:20:13.6084124Z ##[group]Disabling automatic garbage collection
+final	Run actions/checkout@v4	2026-12-28T12:20:13.6085136Z [command]/usr/bin/git config --local gc.auto 0
+final	Run actions/checkout@v4	2026-12-28T12:20:13.6113202Z ##[endgroup]
+final	Run actions/checkout@v4	2026-12-28T12:20:13.6114457Z ##[group]Setting up auth
+final	Run actions/checkout@v4	2026-12-28T12:20:13.6118884Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+final	Run actions/checkout@v4	2026-12-28T12:20:13.6161177Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+final	Run actions/checkout@v4	2026-12-28T12:20:13.6441024Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+final	Run actions/checkout@v4	2026-12-28T12:20:13.6469651Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+final	Run actions/checkout@v4	2026-12-28T12:20:13.6651500Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+final	Run actions/checkout@v4	2026-12-28T12:20:13.6680463Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+final	Run actions/checkout@v4	2026-12-28T12:20:13.6845761Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+final	Run actions/checkout@v4	2026-12-28T12:20:13.6878985Z ##[endgroup]
+final	Run actions/checkout@v4	2026-12-28T12:20:13.6880201Z ##[group]Fetching the repository
+final	Run actions/checkout@v4	2026-12-28T12:20:13.6889565Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +b64d855ad3d8ac322e5b22dac8aac93c78a15a4a:refs/remotes/origin/main
+final	Run actions/checkout@v4	2026-12-28T12:20:14.3282506Z From https://github.com/ElVec1o/lrc-s7-lean-replay
+final	Run actions/checkout@v4	2026-12-28T12:20:14.3283519Z  * [new ref]         b64d855ad3d8ac322e5b22dac8aac93c78a15a4a -> origin/main
+final	Run actions/checkout@v4	2026-12-28T12:20:14.3286045Z ##[endgroup]
+final	Run actions/checkout@v4	2026-12-28T12:20:14.3286955Z ##[group]Determining the checkout info
+final	Run actions/checkout@v4	2026-12-28T12:20:14.3288327Z ##[endgroup]
+final	Run actions/checkout@v4	2026-12-28T12:20:14.3291974Z [command]/usr/bin/git sparse-checkout disable
+final	Run actions/checkout@v4	2026-12-28T12:20:14.3336544Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+final	Run actions/checkout@v4	2026-12-28T12:20:14.3361022Z ##[group]Checking out the ref
+final	Run actions/checkout@v4	2026-12-28T12:20:14.3370091Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+final	Run actions/checkout@v4	2026-12-28T12:20:14.3499428Z Switched to a new branch 'main'
+final	Run actions/checkout@v4	2026-12-28T12:20:14.3502585Z branch 'main' set up to track 'origin/main'.
+final	Run actions/checkout@v4	2026-12-28T12:20:14.3506365Z ##[endgroup]
+final	Run actions/checkout@v4	2026-12-28T12:20:14.3536571Z [command]/usr/bin/git log -1 --format=%H
+final	Run actions/checkout@v4	2026-12-28T12:20:14.3555355Z b64d855ad3d8ac322e5b22dac8aac93c78a15a4a
+final	Run scripts/ci/setup.sh	﻿2026-12-28T12:20:14.3733155Z ##[group]Run scripts/ci/setup.sh
+final	Run scripts/ci/setup.sh	2026-12-28T12:20:14.3733894Z ^[[36;1mscripts/ci/setup.sh^[[0m
+final	Run scripts/ci/setup.sh	2026-12-28T12:20:14.3763091Z shell: /usr/bin/bash -e {0}
+final	Run scripts/ci/setup.sh	2026-12-28T12:20:14.3763727Z env:
+final	Run scripts/ci/setup.sh	2026-12-28T12:20:14.3767468Z   GH_TOKEN: ***
+final	Run scripts/ci/setup.sh	2026-12-28T12:20:14.3768013Z   STREAMS_TAG: streams-v1
+final	Run scripts/ci/setup.sh	2026-12-28T12:20:14.3768500Z   TESTFLAG: 
+final	Run scripts/ci/setup.sh	2026-12-28T12:20:14.3768971Z ##[endgroup]
+final	Run scripts/ci/setup.sh	2026-12-28T12:21:56.5260861Z info: downloading installer
+final	Run scripts/ci/setup.sh	2026-12-28T12:21:57.7184779Z info: downloading https://releases.lean-lang.org/lean4/v4.30.0/lean-4.30.0-linux.tar.zst
+final	Run scripts/ci/setup.sh	2026-12-28T12:22:01.7825923Z info: installing /home/runner/.elan/toolchains/leanprover--lean4---v4.30.0
+final	Run scripts/ci/setup.sh	2026-12-28T12:22:06.4909750Z info: mathlib: cloning https://github.com/leanprover-community/mathlib4
+final	Run scripts/ci/setup.sh	2026-12-28T12:22:38.4302851Z info: mathlib: checking out revision 'c5ea00351c28e24afc9f0f84379aa41082b1188f'
+final	Run scripts/ci/setup.sh	2026-12-28T12:22:40.1292036Z info: plausible: cloning https://github.com/leanprover-community/plausible
+final	Run scripts/ci/setup.sh	2026-12-28T12:22:40.6941830Z info: plausible: checking out revision 'a456461b368b71d2accd95234832cd9c174b5437'
+final	Run scripts/ci/setup.sh	2026-12-28T12:22:40.7036770Z info: LeanSearchClient: cloning https://github.com/leanprover-community/LeanSearchClient
+final	Run scripts/ci/setup.sh	2026-12-28T12:22:41.2234245Z info: LeanSearchClient: checking out revision 'c5d5b8fe6e5158def25cd28eb94e4141ad97c843'
+final	Run scripts/ci/setup.sh	2026-12-28T12:22:41.2299289Z info: importGraph: cloning https://github.com/leanprover-community/import-graph
+final	Run scripts/ci/setup.sh	2026-12-28T12:22:41.8102164Z info: importGraph: checking out revision '515cf9d0c00ece5e661f6de4326a53dedc1e8ea1'
+final	Run scripts/ci/setup.sh	2026-12-28T12:22:41.8207407Z info: proofwidgets: cloning https://github.com/leanprover-community/ProofWidgets4
+final	Run scripts/ci/setup.sh	2026-12-28T12:22:42.6800125Z info: proofwidgets: checking out revision 'a84b3e2475d5c5ab979567b1ad8aea21b764bcf8'
+final	Run scripts/ci/setup.sh	2026-12-28T12:22:43.2502271Z info: aesop: cloning https://github.com/leanprover-community/aesop
+final	Run scripts/ci/setup.sh	2026-12-28T12:22:44.1674849Z info: aesop: checking out revision '558915ae105bfd8074e22d597613d1961822adc2'
+final	Run scripts/ci/setup.sh	2026-12-28T12:22:44.1838489Z info: Qq: cloning https://github.com/leanprover-community/quote4
+final	Run scripts/ci/setup.sh	2026-12-28T12:22:44.7826878Z info: Qq: checking out revision 'a6e6c34c4ef182f83b219a3a5a385f51f44bdc4c'
+final	Run scripts/ci/setup.sh	2026-12-28T12:22:44.7893864Z info: batteries: cloning https://github.com/leanprover-community/batteries
+final	Run scripts/ci/setup.sh	2026-12-28T12:22:48.5218468Z info: batteries: checking out revision '32dc18cde3684679f3c003de608743b57498c56f'
+final	Run scripts/ci/setup.sh	2026-12-28T12:22:48.5476893Z info: Cli: cloning https://github.com/leanprover/lean4-cli
+final	Run scripts/ci/setup.sh	2026-12-28T12:22:49.0881492Z info: Cli: checking out revision '6b907cf12b2e445ccb7c24bc208ef04a1f39e84c'
+final	Run scripts/ci/setup.sh	2026-12-28T12:22:49.5961820Z ✔ [3/25] Built Cache.Init (225ms)
+final	Run scripts/ci/setup.sh	2026-12-28T12:22:49.6963031Z ✔ [4/25] Built Cache.Lean (290ms)
+final	Run scripts/ci/setup.sh	2026-12-28T12:22:49.6963835Z ✔ [5/25] Built Cache.Init:c.o (73ms)
+final	Run scripts/ci/setup.sh	2026-12-28T12:22:49.7964556Z ✔ [6/25] Built Cache.Lean:c.o (99ms)
+final	Run scripts/ci/setup.sh	2026-12-28T12:22:52.7008923Z ✔ [14/25] Built Batteries.Data.String.Basic:c.o (111ms)
+final	Run scripts/ci/setup.sh	2026-12-28T12:22:52.8002766Z ✔ [15/25] Built Batteries.Data.Array.Match:c.o (214ms)
+final	Run scripts/ci/setup.sh	2026-12-28T12:22:52.8003873Z ✔ [16/25] Built Batteries.Data.String.Matcher:c.o (208ms)
+final	Run scripts/ci/setup.sh	2026-12-28T12:22:53.9020523Z ✔ [17/25] Built Cache.IO (1.3s)
+final	Run scripts/ci/setup.sh	2026-12-28T12:22:54.5048881Z ✔ [18/25] Built Cache.Hashing (594ms)
+final	Run scripts/ci/setup.sh	2026-12-28T12:22:54.9041297Z ✔ [19/25] Built Cache.Hashing:c.o (347ms)
+final	Run scripts/ci/setup.sh	2026-12-28T12:22:55.3044203Z ✔ [20/25] Built Cache.IO:c.o (1.4s)
+final	Run scripts/ci/setup.sh	2026-12-28T12:22:56.2052365Z ✔ [21/25] Built Cache.Requests (1.7s)
+final	Run scripts/ci/setup.sh	2026-12-28T12:22:57.0050633Z ✔ [22/25] Built Cache.Main (734ms)
+final	Run scripts/ci/setup.sh	2026-12-28T12:22:57.4054556Z ✔ [23/25] Built Cache.Main:c.o (481ms)
+final	Run scripts/ci/setup.sh	2026-12-28T12:22:58.0060207Z ✔ [24/25] Built Cache.Requests:c.o (1.8s)
+final	Run scripts/ci/setup.sh	2026-12-28T12:22:58.4064480Z ✔ [25/25] Built cache:exe (461ms)
+final	Run scripts/ci/setup.sh	2026-12-28T12:23:00.0989172Z Current branch: HEAD
+final	Run scripts/ci/setup.sh	2026-12-28T12:23:00.0990074Z Using cache (Azure) from origin: (some leanprover-community/mathlib4)
+final	Run scripts/ci/setup.sh	2026-12-28T12:23:01.1438192Z 
+final	Run scripts/ci/setup.sh	2026-12-28T12:23:01.1438886Z Attempting to download 8459 file(s) from leanprover-community/mathlib4 cache
+final	Run scripts/ci/setup.sh	2026-12-28T12:23:01.2445233Z Downloaded: 1 file(s) [attempted 1/8459 = 0%, 16 KB/s], Decompressed: 0
+final	Run scripts/ci/setup.sh	2026-12-28T12:23:01.3442393Z Downloaded: 76 file(s) [attempted 76/8459 = 0%, 79 KB/s], Decompressed: 25
+final	Run scripts/ci/setup.sh	2026-12-28T12:23:01.4456367Z Downloaded: 162 file(s) [attempted 162/8459 = 1%, 596 KB/s], Decompressed: 79
+final	Run scripts/ci/setup.sh	2026-12-28T12:23:01.5447949Z Downloaded: 264 file(s) [attempted 264/8459 = 3%, 515 KB/s], Decompressed: 79
+final	Run scripts/ci/setup.sh	2026-12-28T12:23:01.6499419Z Downloaded: 376 file(s) [attempted 376/8459 = 4%, 3863 KB/s], Decompressed: 79
+final	Run scripts/ci/setup.sh	2026-12-28T12:23:01.7527980Z Downloaded: 492 file(s) [attempted 492/8459 = 5%, 231 KB/s], Decompressed: 162
+final	Run scripts/ci/setup.sh	2026-12-28T12:23:01.8547962Z Downloaded: 604 file(s) [attempted 604/8459 = 7%, 701 KB/s], Decompressed: 162
+final	Run scripts/ci/setup.sh	2026-12-28T12:23:01.9535389Z Downloaded: 720 file(s) [attempted 720/8459 = 8%, 471 KB/s], Decompressed: 162
+final	Run scripts/ci/setup.sh	2026-12-28T12:23:02.0577298Z Downloaded: 829 file(s) [attempted 829/8459 = 9%, 342 KB/s], Decompressed: 162
+final	Run scripts/ci/setup.sh	2026-12-28T12:23:02.1597891Z Downloaded: 943 file(s) [attempted 943/8459 = 11%, 744 KB/s], Decompressed: 162
+final	Run scripts/ci/setup.sh	2026-12-28T12:23:02.2597957Z Downloaded: 1071 file(s) [attempted 1071/8459 = 12%, 809 KB/s], Decompressed: 162
+final	Run scripts/ci/setup.sh	2026-12-28T12:23:02.3642047Z Downloaded: 1176 file(s) [attempted 1176/8459 = 13%, 366 KB/s], Decompressed: 404
+final	Run scripts/ci/setup.sh	2026-12-28T12:23:02.4640156Z Downloaded: 1289 file(s) [attempted 1289/8459 = 15%, 673 KB/s], Decompressed: 404
+final	Run scripts/ci/setup.sh	2026-12-28T12:23:02.5650972Z Downloaded: 1410 file(s) [attempted 1410/8459 = 16%, 333 KB/s], Decompressed: 404
+final	Run scripts/ci/setup.sh	2026-12-28T12:23:02.6658152Z Downloaded: 1517 file(s) [attempted 1517/8459 = 17%, 477 KB/s], Decompressed: 404
+final	Run scripts/ci/setup.sh	2026-12-28T12:23:02.7669327Z Downloaded: 1636 file(s) [attempted 1636/8459 = 19%, 708 KB/s], Decompressed: 404
+final	Run scripts/ci/setup.sh	2026-12-28T12:23:02.8687932Z Downloaded: 1744 file(s) [attempted 1744/8459 = 20%, 268 KB/s], Decompressed: 404
+final	Run scripts/ci/setup.sh	2026-12-28T12:23:02.9717997Z Downloaded: 1860 file(s) [attempted 1860/8459 = 21%, 357 KB/s], Decompressed: 404
+final	Run scripts/ci/setup.sh	2026-12-28T12:23:03.0708004Z Downloaded: 1972 file(s) [attempted 1972/8459 = 23%, 128 KB/s], Decompressed: 404
+final	Run scripts/ci/setup.sh	2026-12-28T12:23:03.1708109Z Downloaded: 2083 file(s) [attempted 2083/8459 = 24%, 2182 KB/s], Decompressed: 404
+final	Run scripts/ci/setup.sh	2026-12-28T12:23:03.2715807Z Downloaded: 2193 file(s) [attempted 2193/8459 = 25%, 1410 KB/s], Decompressed: 404
+final	Run scripts/ci/setup.sh	2026-12-28T12:23:03.3717877Z Downloaded: 2308 file(s) [attempted 2308/8459 = 27%, 413 KB/s], Decompressed: 404
+final	Run scripts/ci/setup.sh	2026-12-28T12:23:03.4737969Z Downloaded: 2422 file(s) [attempted 2422/8459 = 28%, 787 KB/s], Decompressed: 404
+final	Run scripts/ci/setup.sh	2026-12-28T12:23:03.5838171Z Downloaded: 2531 file(s) [attempted 2531/8459 = 29%, 1494 KB/s], Decompressed: 404
+final	Run scripts/ci/setup.sh	2026-12-28T12:23:03.6873009Z Downloaded: 2605 file(s) [attempted 2605/8459 = 30%, 3713 KB/s], Decompressed: 404
+final	Run scripts/ci/setup.sh	2026-12-28T12:23:03.7828631Z Downloaded: 2711 file(s) [attempted 2711/8459 = 32%, 1444 KB/s], Decompressed: 404
+final	Run scripts/ci/setup.sh	2026-12-28T12:23:03.8865432Z Downloaded: 2822 file(s) [attempted 2822/8459 = 33%, 1632 KB/s], Decompressed: 404
+final	Run scripts/ci/setup.sh	2026-12-28T12:23:03.9859055Z Downloaded: 2929 file(s) [attempted 2929/8459 = 34%, 2130 KB/s], Decompressed: 1083
+final	Run scripts/ci/setup.sh	2026-12-28T12:23:04.0881137Z Downloaded: 3041 file(s) [attempted 3041/8459 = 35%, 3747 KB/s], Decompressed: 1083
+final	Run scripts/ci/setup.sh	2026-12-28T12:23:04.1883066Z Downloaded: 3152 file(s) [attempted 3152/8459 = 37%, 1137 KB/s], Decompressed: 1083
+final	Run scripts/ci/setup.sh	2026-12-28T12:23:04.2878654Z Downloaded: 3269 file(s) [attempted 3269/8459 = 38%, 545 KB/s], Decompressed: 1083
+final	Run scripts/ci/setup.sh	2026-12-28T12:23:04.3951946Z Downloaded: 3375 file(s) [attempted 3375/8459 = 39%, 118 KB/s], Decompressed: 1083
+final	Run scripts/ci/setup.sh	2026-12-28T12:23:04.4972234Z Downloaded: 3482 file(s) [attempted 3482/8459 = 41%, 694 KB/s], Decompressed: 1083
+final	Run scripts/ci/setup.sh	2026-12-28T12:23:04.6047324Z Downloaded: 3588 file(s) [attempted 3588/8459 = 42%, 525 KB/s], Decompressed: 1083
+final	Run scripts/ci/setup.sh	2026-12-28T12:23:04.7038362Z Downloaded: 3697 file(s) [attempted 3697/8459 = 43%, 1779 KB/s], Decompressed: 1083
+final	Run scripts/ci/setup.sh	2026-12-28T12:23:04.8333567Z Downloaded: 3809 file(s) [attempted 3809/8459 = 45%, 995 KB/s], Decompressed: 1083
+final	Run scripts/ci/setup.sh	2026-12-28T12:23:04.9437938Z Downloaded: 3882 file(s) [attempted 3882/8459 = 45%, 1705 KB/s], Decompressed: 1083
+final	Run scripts/ci/setup.sh	2026-12-28T12:23:05.0486760Z Downloaded: 3982 file(s) [attempted 3982/8459 = 47%, 341 KB/s], Decompressed: 1083
+final	Run scripts/ci/setup.sh	2026-12-28T12:23:05.1520353Z Downloaded: 4091 file(s) [attempted 4091/8459 = 48%, 111 KB/s], Decompressed: 1083
+final	Run scripts/ci/setup.sh	2026-12-28T12:23:05.2508683Z Downloaded: 4205 file(s) [attempted 4205/8459 = 49%, 215 KB/s], Decompressed: 1083
+final	Run scripts/ci/setup.sh	2026-12-28T12:23:05.3525040Z Downloaded: 4316 file(s) [attempted 4316/8459 = 51%, 1003 KB/s], Decompressed: 1083
+final	Run scripts/ci/setup.sh	2026-12-28T12:23:05.4528119Z Downloaded: 4437 file(s) [attempted 4437/8459 = 52%, 516 KB/s], Decompressed: 1083
+final	Run scripts/ci/setup.sh	2026-12-28T12:23:05.5518491Z Downloaded: 4546 file(s) [attempted 4546/8459 = 53%, 343 KB/s], Decompressed: 1083
+final	Run scripts/ci/setup.sh	2026-12-28T12:23:05.6520205Z Downloaded: 4661 file(s) [attempted 4661/8459 = 55%, 159 KB/s], Decompressed: 1083
+final	Run scripts/ci/setup.sh	2026-12-28T12:23:05.7557916Z Downloaded: 4773 file(s) [attempted 4773/8459 = 56%, 71 KB/s], Decompressed: 1083
+final	Run scripts/ci/setup.sh	2026-12-28T12:23:05.8538535Z Downloaded: 4885 file(s) [attempted 4885/8459 = 57%, 2418 KB/s], Decompressed: 1083
+final	Run scripts/ci/setup.sh	2026-12-28T12:23:05.9564252Z Downloaded: 5004 file(s) [attempted 5004/8459 = 59%, 252 KB/s], Decompressed: 1083
+final	Run scripts/ci/setup.sh	2026-12-28T12:23:06.0607890Z Downloaded: 5112 file(s) [attempted 5112/8459 = 60%, 1477 KB/s], Decompressed: 1083
+final	Run scripts/ci/setup.sh	2026-12-28T12:23:06.1599543Z Downloaded: 5221 file(s) [attempted 5221/8459 = 61%, 4951 KB/s], Decompressed: 1083
+final	Run scripts/ci/setup.sh	2026-12-28T12:23:06.2603962Z Downloaded: 5343 file(s) [attempted 5343/8459 = 63%, 442 KB/s], Decompressed: 1083
+final	Run scripts/ci/setup.sh	2026-12-28T12:23:06.3618244Z Downloaded: 5454 file(s) [attempted 5454/8459 = 64%, 415 KB/s], Decompressed: 1083
+final	Run scripts/ci/setup.sh	2026-12-28T12:23:06.4627934Z Downloaded: 5565 file(s) [attempted 5565/8459 = 65%, 347 KB/s], Decompressed: 1083
+final	Run scripts/ci/setup.sh	2026-12-28T12:23:06.5628103Z Downloaded: 5681 file(s) [attempted 5681/8459 = 67%, 3922 KB/s], Decompressed: 1083
+final	Run scripts/ci/setup.sh	2026-12-28T12:23:06.6984811Z Downloaded: 5793 file(s) [attempted 5793/8459 = 68%, 398 KB/s], Decompressed: 1083
+final	Run scripts/ci/setup.sh	2026-12-28T12:23:06.8012917Z Downloaded: 5878 file(s) [attempted 5878/8459 = 69%, 169 KB/s], Decompressed: 1083
+final	Run scripts/ci/setup.sh	2026-12-28T12:23:06.8982631Z Downloaded: 5987 file(s) [attempted 5987/8459 = 70%, 872 KB/s], Decompressed: 1083
+final	Run scripts/ci/setup.sh	2026-12-28T12:23:06.9987040Z Downloaded: 6109 file(s) [attempted 6109/8459 = 72%, 2785 KB/s], Decompressed: 1083
+final	Run scripts/ci/setup.sh	2026-12-28T12:23:07.0998208Z Downloaded: 6222 file(s) [attempted 6222/8459 = 73%, 537 KB/s], Decompressed: 1083
+final	Run scripts/ci/setup.sh	2026-12-28T12:23:07.2087337Z Downloaded: 6331 file(s) [attempted 6331/8459 = 74%, 111 KB/s], Decompressed: 1083
+final	Run scripts/ci/setup.sh	2026-12-28T12:23:07.3085333Z Downloaded: 6442 file(s) [attempted 6442/8459 = 76%, 1880 KB/s], Decompressed: 1083
+final	Run scripts/ci/setup.sh	2026-12-28T12:23:07.4111333Z Downloaded: 6549 file(s) [attempted 6549/8459 = 77%, 1540 KB/s], Decompressed: 1083
+final	Run scripts/ci/setup.sh	2026-12-28T12:23:07.5124933Z Downloaded: 6667 file(s) [attempted 6667/8459 = 78%, 1153 KB/s], Decompressed: 1083
+final	Run scripts/ci/setup.sh	2026-12-28T12:23:07.6138074Z Downloaded: 6793 file(s) [attempted 6793/8459 = 80%, 806 KB/s], Decompressed: 1083
+final	Run scripts/ci/setup.sh	2026-12-28T12:23:07.7151501Z Downloaded: 6900 file(s) [attempted 6900/8459 = 81%, 4382 KB/s], Decompressed: 1083
+final	Run scripts/ci/setup.sh	2026-12-28T12:23:07.8167842Z Downloaded: 7016 file(s) [attempted 7016/8459 = 82%, 371 KB/s], Decompressed: 1083
+final	Run scripts/ci/setup.sh	2026-12-28T12:23:07.9154310Z Downloaded: 7136 file(s) [attempted 7136/8459 = 84%, 351 KB/s], Decompressed: 1083
+final	Run scripts/ci/setup.sh	2026-12-28T12:23:08.0175636Z Downloaded: 7246 file(s) [attempted 7246/8459 = 85%, 116 KB/s], Decompressed: 1083
+final	Run scripts/ci/setup.sh	2026-12-28T12:23:08.1221215Z Downloaded: 7359 file(s) [attempted 7359/8459 = 86%, 486 KB/s], Decompressed: 1083
+final	Run scripts/ci/setup.sh	2026-12-28T12:23:08.2267898Z Downloaded: 7464 file(s) [attempted 7464/8459 = 88%, 3148 KB/s], Decompressed: 1083
+final	Run scripts/ci/setup.sh	2026-12-28T12:23:08.4184609Z Downloaded: 7570 file(s) [attempted 7570/8459 = 89%, 389 KB/s], Decompressed: 1083
+final	Run scripts/ci/setup.sh	2026-12-28T12:23:08.5367983Z Downloaded: 7696 file(s) [attempted 7696/8459 = 90%, 1240 KB/s], Decompressed: 1083
+final	Run scripts/ci/setup.sh	2026-12-28T12:23:08.6340877Z Downloaded: 7803 file(s) [attempted 7803/8459 = 92%, 289 KB/s], Decompressed: 2875
+final	Run scripts/ci/setup.sh	2026-12-28T12:23:08.7526034Z Downloaded: 7905 file(s) [attempted 7905/8459 = 93%, 243 KB/s], Decompressed: 2875
+final	Run scripts/ci/setup.sh	2026-12-28T12:23:08.8579667Z Downloaded: 8006 file(s) [attempted 8006/8459 = 94%, 613 KB/s], Decompressed: 2875
+final	Run scripts/ci/setup.sh	2026-12-28T12:23:08.9629910Z Downloaded: 8116 file(s) [attempted 8116/8459 = 95%, 344 KB/s], Decompressed: 2875
+final	Run scripts/ci/setup.sh	2026-12-28T12:23:09.0610169Z Downloaded: 8232 file(s) [attempted 8232/8459 = 97%, 1498 KB/s], Decompressed: 2875
+final	Run scripts/ci/setup.sh	2026-12-28T12:23:09.1647896Z Downloaded: 8336 file(s) [attempted 8336/8459 = 98%, 3326 KB/s], Decompressed: 2875
+final	Run scripts/ci/setup.sh	2026-12-28T12:23:09.2213568Z Downloaded: 8447 file(s) [attempted 8447/8459 = 99%, 628 KB/s], Decompressed: 2875
+final	Run scripts/ci/setup.sh	2026-12-28T12:23:09.2228204Z Downloaded: 8459 file(s) [attempted 8459/8459 = 100%, 628 KB/s], Decompressed: 2875
+final	Run scripts/ci/setup.sh	2026-12-28T12:23:33.8135622Z Decompressed 8459 file(s)
+final	Run scripts/ci/setup.sh	2026-12-28T12:23:33.8136226Z Already decompressed 8459 file(s)
+final	Run scripts/ci/setup.sh	2026-12-28T12:23:33.8933531Z Lean (version 4.30.0, x86_64-unknown-linux-gnu, commit d024af099ca4bf2c86f649261ebf59565dc8c622, Release)
+final	Run scripts/ci/setup.sh	2026-12-28T12:23:34.3440017Z cargo 1.100.1 (3acc79c0c 2026-11-05)
+final	Run scripts/ci/setup.sh	2026-12-28T12:23:34.3852907Z 4
+final	Run scripts/ci/setup.sh	2026-12-28T12:23:34.3865305Z                total        used        free      shared  buff/cache   available
+final	Run scripts/ci/setup.sh	2026-12-28T12:23:34.3865770Z Mem:              15           1           2           0          12          14
+final	Run scripts/ci/setup.sh	2026-12-28T12:23:34.3866417Z Swap:             10           0          10
+final	Run scripts/ci/setup.sh	2026-12-28T12:23:34.4153896Z Filesystem      Size  Used Avail Use% Mounted on
+final	Run scripts/ci/setup.sh	2026-12-28T12:23:34.4154345Z /dev/root       145G   60G   85G  42% /
+final	Run actions/download-artifact@v4	﻿2026-12-28T12:23:34.4396905Z ##[group]Run actions/download-artifact@v4
+final	Run actions/download-artifact@v4	2026-12-28T12:23:34.4397423Z with:
+final	Run actions/download-artifact@v4	2026-12-28T12:23:34.4397670Z   name: n7base
+final	Run actions/download-artifact@v4	2026-12-28T12:23:34.4397978Z   path: out/in
+final	Run actions/download-artifact@v4	2026-12-28T12:23:34.4398233Z   run-id: 52160712006
+final	Run actions/download-artifact@v4	2026-12-28T12:23:34.4400607Z   github-token: ***
+final	Run actions/download-artifact@v4	2026-12-28T12:23:34.4400881Z   merge-multiple: false
+final	Run actions/download-artifact@v4	2026-12-28T12:23:34.4401157Z   repository: ElVec1o/lrc-s7-lean-replay
+final	Run actions/download-artifact@v4	2026-12-28T12:23:34.4401510Z env:
+final	Run actions/download-artifact@v4	2026-12-28T12:23:34.4403563Z   GH_TOKEN: ***
+final	Run actions/download-artifact@v4	2026-12-28T12:23:34.4403822Z   STREAMS_TAG: streams-v1
+final	Run actions/download-artifact@v4	2026-12-28T12:23:34.4404129Z   TESTFLAG: 
+final	Run actions/download-artifact@v4	2026-12-28T12:23:34.4404351Z ##[endgroup]
+final	Run actions/download-artifact@v4	2026-12-28T12:23:34.5882966Z Downloading single artifact
+final	Run actions/download-artifact@v4	2026-12-28T12:23:34.5965617Z (node:2672) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+final	Run actions/download-artifact@v4	2026-12-28T12:23:34.5967048Z (Use `node --trace-deprecation ...` to show where the warning was created)
+final	Run actions/download-artifact@v4	2026-12-28T12:23:34.6156471Z (node:2672) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+final	Run actions/download-artifact@v4	2026-12-28T12:23:34.9680061Z Preparing to download the following artifacts:
+final	Run actions/download-artifact@v4	2026-12-28T12:23:34.9681141Z - n7base (ID: 17997385043, Size: 12783835, Expected Digest: sha256:85782e12399f330801add0e91f80b4635225edc28737b2177709f382f1cf94c4)
+final	Run actions/download-artifact@v4	2026-12-28T12:23:34.9708053Z Downloading artifact '17997385043' from 'ElVec1o/lrc-s7-lean-replay'
+final	Run actions/download-artifact@v4	2026-12-28T12:23:35.2983114Z Redirecting to blob download url: https://productionresultssa30.blob.core.windows.net/actions-results/b8a38a4f-4aaa-46a3-b285-4a6998257666/workflow-job-run-ed704a76-cb0a-5484-b82b-6d0019ed4f0e/artifacts/1c09589b436df02ba05540df1854e8b72c3c222f498b83f042f1b7ebfeaa74a8.zip
+final	Run actions/download-artifact@v4	2026-12-28T12:23:35.2984653Z Starting download of artifact to: /home/runner/work/lrc-s7-lean-replay/lrc-s7-lean-replay/out/in
+final	Run actions/download-artifact@v4	2026-12-28T12:23:35.5598603Z (node:2672) [DEP0005] DeprecationWarning: Buffer() is deprecated due to security and usability issues. Please use the Buffer.alloc(), Buffer.allocUnsafe(), or Buffer.from() methods instead.
+final	Run actions/download-artifact@v4	2026-12-28T12:23:36.4315678Z SHA256 digest of downloaded artifact is 85782e12399f330801add0e91f80b4635225edc28737b2177709f382f1cf94c4
+final	Run actions/download-artifact@v4	2026-12-28T12:23:36.4316670Z Artifact download completed successfully.
+final	Run actions/download-artifact@v4	2026-12-28T12:23:36.4317310Z Total of 1 artifact(s) downloaded
+final	Run actions/download-artifact@v4	2026-12-28T12:23:36.4321131Z Download artifact has finished successfully
+final	Run actions/download-artifact@v4	﻿2026-12-28T12:23:36.4737690Z ##[group]Run actions/download-artifact@v4
+final	Run actions/download-artifact@v4	2026-12-28T12:23:36.4738059Z with:
+final	Run actions/download-artifact@v4	2026-12-28T12:23:36.4738320Z   pattern: n7oleans-chunk-*
+final	Run actions/download-artifact@v4	2026-12-28T12:23:36.4738608Z   merge-multiple: true
+final	Run actions/download-artifact@v4	2026-12-28T12:23:36.4738901Z   path: out/in
+final	Run actions/download-artifact@v4	2026-12-28T12:23:36.4739279Z   run-id: 52160712006
+final	Run actions/download-artifact@v4	2026-12-28T12:23:36.4741838Z   github-token: ***
+final	Run actions/download-artifact@v4	2026-12-28T12:23:36.4742123Z   repository: ElVec1o/lrc-s7-lean-replay
+final	Run actions/download-artifact@v4	2026-12-28T12:23:36.4742431Z env:
+final	Run actions/download-artifact@v4	2026-12-28T12:23:36.4744563Z   GH_TOKEN: ***
+final	Run actions/download-artifact@v4	2026-12-28T12:23:36.4744805Z   STREAMS_TAG: streams-v1
+final	Run actions/download-artifact@v4	2026-12-28T12:23:36.4745103Z   TESTFLAG: 
+final	Run actions/download-artifact@v4	2026-12-28T12:23:36.4745346Z ##[endgroup]
+final	Run actions/download-artifact@v4	2026-12-28T12:23:36.6052081Z Fetching artifact list for workflow run 52160712006 in repository ElVec1o/lrc-s7-lean-replay
+final	Run actions/download-artifact@v4	2026-12-28T12:23:36.6132012Z (node:2685) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+final	Run actions/download-artifact@v4	2026-12-28T12:23:36.6133242Z (Use `node --trace-deprecation ...` to show where the warning was created)
+final	Run actions/download-artifact@v4	2026-12-28T12:23:36.6318193Z (node:2685) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+final	Run actions/download-artifact@v4	2026-12-28T12:23:36.9940011Z Found 60 artifact(s)
+final	Run actions/download-artifact@v4	2026-12-28T12:23:36.9941890Z Filtering artifacts by pattern 'n7oleans-chunk-*'
+final	Run actions/download-artifact@v4	2026-12-28T12:23:36.9958410Z Preparing to download the following artifacts:
+final	Run actions/download-artifact@v4	2026-12-28T12:23:36.9959554Z - n7oleans-chunk-28 (ID: 18028598216, Size: 248831, Expected Digest: sha256:5cbc104f0ae6a408ae9d532c1b00c50932471fa5e883b987d00585e54a2424b3)
+final	Run actions/download-artifact@v4	2026-12-28T12:23:36.9960987Z - n7oleans-chunk-29 (ID: 18027601758, Size: 248425, Expected Digest: sha256:4570cc458395f95ed72dda514a242a789c5a7b2c88148cac326f12cfa55fa580)
+final	Run actions/download-artifact@v4	2026-12-28T12:23:36.9962839Z - n7oleans-chunk-27 (ID: 18024559104, Size: 248003, Expected Digest: sha256:171faab5fe0644ac178956ce23fee163db9bcfa69c03ad0f0745ee0909da0bfc)
+final	Run actions/download-artifact@v4	2026-12-28T12:23:36.9964360Z - n7oleans-chunk-26 (ID: 18024048423, Size: 247042, Expected Digest: sha256:564927b358fd3ab999b7beae25818aa783d28e733e8b9f05c53d30ec499eb4c6)
+final	Run actions/download-artifact@v4	2026-12-28T12:23:36.9966945Z - n7oleans-chunk-24 (ID: 18023756392, Size: 247096, Expected Digest: sha256:fa7542ac797a30aafa1d92e647466c5a3e77441aa21a94481de9919d73a4d9b1)
+final	Run actions/download-artifact@v4	2026-12-28T12:23:36.9969838Z - n7oleans-chunk-15 (ID: 18023696795, Size: 252736, Expected Digest: sha256:3f7605882674e437b2fa19211e2d44b78a30c69f012cb3fa5692bed1f098fb26)
+final	Run actions/download-artifact@v4	2026-12-28T12:23:36.9971394Z - n7oleans-chunk-25 (ID: 18023663002, Size: 246504, Expected Digest: sha256:e0d1f28ab1ee463eb4d21b8649744f6f2bb2deac0fe5ddac3651591f0c3c49ad)
+final	Run actions/download-artifact@v4	2026-12-28T12:23:36.9972811Z - n7oleans-chunk-21 (ID: 18023502891, Size: 246531, Expected Digest: sha256:abd73e64f24c675519d7eeddd75aff432ff1e2c458f9ef26395f680fbc021e1a)
+final	Run actions/download-artifact@v4	2026-12-28T12:23:36.9974271Z - n7oleans-chunk-20 (ID: 18019919141, Size: 247102, Expected Digest: sha256:d2b793799eec829e17d5f641ee75f120ef037daedc152723ab6f1deee7d249ff)
+final	Run actions/download-artifact@v4	2026-12-28T12:23:36.9975682Z - n7oleans-chunk-23 (ID: 18019754050, Size: 247415, Expected Digest: sha256:0ddfee2695b48d2b1e87b594b9c5b3291f1ed02df9f44430e90c4983a95726f5)
+final	Run actions/download-artifact@v4	2026-12-28T12:23:36.9977426Z - n7oleans-chunk-22 (ID: 18019605382, Size: 247817, Expected Digest: sha256:30c682669d9d2257323a1492163cd808fa9f993230c0706b2b5f27676651b6ae)
+final	Run actions/download-artifact@v4	2026-12-28T12:23:36.9978554Z - n7oleans-chunk-13 (ID: 18016466498, Size: 253340, Expected Digest: sha256:3d419151d612bfeb092b1658627dc49c5dab8bd7798a28fc546c89e6a6e1d2d2)
+final	Run actions/download-artifact@v4	2026-12-28T12:23:36.9979409Z - n7oleans-chunk-19 (ID: 18016078799, Size: 245169, Expected Digest: sha256:62db0946bc934ba906a4e3d816dca204cbdc5beb2c2c3fe5143b1ff5d6481df6)
+final	Run actions/download-artifact@v4	2026-12-28T12:23:36.9980453Z - n7oleans-chunk-18 (ID: 18015503638, Size: 247693, Expected Digest: sha256:7c89b650a1e5def3e8b5aba3aa85b279627d8b7b69f8a640b50c1e954a533d87)
+final	Run actions/download-artifact@v4	2026-12-28T12:23:36.9981749Z - n7oleans-chunk-7 (ID: 18014117821, Size: 251108, Expected Digest: sha256:6d809e4d30ea9ff09c4f94a9c3b3377c24c61baa661d3c2540d04f6746e1f014)
+final	Run actions/download-artifact@v4	2026-12-28T12:23:36.9983258Z - n7oleans-chunk-4 (ID: 18013008569, Size: 252615, Expected Digest: sha256:7e9dede01d285fa9c3b9e364fab423782e3b14b8329605c7adfb84bc599e5604)
+final	Run actions/download-artifact@v4	2026-12-28T12:23:36.9984469Z - n7oleans-chunk-10 (ID: 18012193093, Size: 253564, Expected Digest: sha256:41c3d8ae012efc1b1b7b8c456a5842fd8cde53b72ab2202a7e4aa9cbaa3c3d25)
+final	Run actions/download-artifact@v4	2026-12-28T12:23:36.9985445Z - n7oleans-chunk-6 (ID: 18011981025, Size: 253445, Expected Digest: sha256:8c49b3769ac5632a5a205254922777bc546188e2a40a4edc47e71898a0a0c9bc)
+final	Run actions/download-artifact@v4	2026-12-28T12:23:36.9986615Z - n7oleans-chunk-3 (ID: 18011736558, Size: 252122, Expected Digest: sha256:0d14310fff22832400ac0c9713c775b538a7859edf1eb2f77a02bd26dfa6a6bb)
+final	Run actions/download-artifact@v4	2026-12-28T12:23:36.9987839Z - n7oleans-chunk-9 (ID: 18010804712, Size: 251932, Expected Digest: sha256:cd6b56bbcb8fa9c5f289de63111d61b017c10bf25f680ab03d7189a1699d454a)
+final	Run actions/download-artifact@v4	2026-12-28T12:23:36.9989266Z - n7oleans-chunk-0 (ID: 18009548331, Size: 248179, Expected Digest: sha256:46ef67b42563e53f54ee6a31e847704a6ff16015be0c9dbc56927d3b77d5cfd6)
+final	Run actions/download-artifact@v4	2026-12-28T12:23:36.9990322Z - n7oleans-chunk-12 (ID: 18008253405, Size: 251967, Expected Digest: sha256:badec1c05f55707732a456ec3c53b6ff53dc51d7ed38bfb6db22de984af70bbf)
+final	Run actions/download-artifact@v4	2026-12-28T12:23:36.9991642Z - n7oleans-chunk-11 (ID: 18007895002, Size: 252624, Expected Digest: sha256:8f7a722e77e810dfe01d5bd574404e44022488ec850d839a87c3f1b2ae6f4c45)
+final	Run actions/download-artifact@v4	2026-12-28T12:23:36.9992978Z - n7oleans-chunk-1 (ID: 18007608533, Size: 248892, Expected Digest: sha256:6db1c378de75e35c6c5a42b38065f4b7d497f6af970885fc0a6aad1cb1b49c08)
+final	Run actions/download-artifact@v4	2026-12-28T12:23:36.9994246Z - n7oleans-chunk-14 (ID: 18007399570, Size: 251225, Expected Digest: sha256:afaa677d776873e0041bd9e643035fa53d45e998a18135d879c6a910ff3a1731)
+final	Run actions/download-artifact@v4	2026-12-28T12:23:36.9995612Z - n7oleans-chunk-17 (ID: 18007073205, Size: 248519, Expected Digest: sha256:da092da1be260c90a92abfa11788d65c3bf0a322686714a4cc3a5f6d437e19e9)
+final	Run actions/download-artifact@v4	2026-12-28T12:23:36.9996844Z - n7oleans-chunk-2 (ID: 18006777102, Size: 251763, Expected Digest: sha256:8f2f744506428c521ea250d5e7b316d1501fe5cf24a8c5204994fb6867a83281)
+final	Run actions/download-artifact@v4	2026-12-28T12:23:36.9998278Z - n7oleans-chunk-8 (ID: 18002903724, Size: 254215, Expected Digest: sha256:066a6c553d33c95671ab58e48f9894693f08e6948a85a073b372b5b084bf231e)
+final	Run actions/download-artifact@v4	2026-12-28T12:23:36.9999547Z - n7oleans-chunk-5 (ID: 18002422360, Size: 253075, Expected Digest: sha256:83c156cd94c50f4e0e42e318ce4daa7a5dc745ca2e0d7370f351b9921477bf7b)
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.0001176Z Downloading artifact '18028598216' from 'ElVec1o/lrc-s7-lean-replay'
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.0038590Z Downloading artifact '18027601758' from 'ElVec1o/lrc-s7-lean-replay'
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.0096122Z Downloading artifact '18024559104' from 'ElVec1o/lrc-s7-lean-replay'
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.0147977Z Downloading artifact '18024048423' from 'ElVec1o/lrc-s7-lean-replay'
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.0186520Z Downloading artifact '18023756392' from 'ElVec1o/lrc-s7-lean-replay'
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.0232395Z Downloading artifact '18023696795' from 'ElVec1o/lrc-s7-lean-replay'
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.0284984Z Downloading artifact '18023663002' from 'ElVec1o/lrc-s7-lean-replay'
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.0308368Z Downloading artifact '18023502891' from 'ElVec1o/lrc-s7-lean-replay'
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.0336788Z Downloading artifact '18019919141' from 'ElVec1o/lrc-s7-lean-replay'
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.0382570Z Downloading artifact '18019754050' from 'ElVec1o/lrc-s7-lean-replay'
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.0405332Z Downloading artifact '18019605382' from 'ElVec1o/lrc-s7-lean-replay'
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.0427492Z Downloading artifact '18016466498' from 'ElVec1o/lrc-s7-lean-replay'
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.0457916Z Downloading artifact '18016078799' from 'ElVec1o/lrc-s7-lean-replay'
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.0517972Z Downloading artifact '18015503638' from 'ElVec1o/lrc-s7-lean-replay'
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.0528076Z Downloading artifact '18014117821' from 'ElVec1o/lrc-s7-lean-replay'
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.0568467Z Downloading artifact '18013008569' from 'ElVec1o/lrc-s7-lean-replay'
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.0646088Z Downloading artifact '18012193093' from 'ElVec1o/lrc-s7-lean-replay'
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.0664888Z Downloading artifact '18011981025' from 'ElVec1o/lrc-s7-lean-replay'
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.0687537Z Downloading artifact '18011736558' from 'ElVec1o/lrc-s7-lean-replay'
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.0715685Z Downloading artifact '18010804712' from 'ElVec1o/lrc-s7-lean-replay'
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.0746261Z Downloading artifact '18009548331' from 'ElVec1o/lrc-s7-lean-replay'
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.0773001Z Downloading artifact '18008253405' from 'ElVec1o/lrc-s7-lean-replay'
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.0838037Z Downloading artifact '18007895002' from 'ElVec1o/lrc-s7-lean-replay'
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.0856526Z Downloading artifact '18007608533' from 'ElVec1o/lrc-s7-lean-replay'
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.0876228Z Downloading artifact '18007399570' from 'ElVec1o/lrc-s7-lean-replay'
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.0895764Z Downloading artifact '18007073205' from 'ElVec1o/lrc-s7-lean-replay'
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.0916779Z Downloading artifact '18006777102' from 'ElVec1o/lrc-s7-lean-replay'
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.0938607Z Downloading artifact '18002903724' from 'ElVec1o/lrc-s7-lean-replay'
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.1038482Z Downloading artifact '18002422360' from 'ElVec1o/lrc-s7-lean-replay'
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.3072105Z Redirecting to blob download url: https://productionresultssa30.blob.core.windows.net/actions-results/b8a38a4f-4aaa-46a3-b285-4a6998257666/workflow-job-run-0ec5b231-eddd-56ad-92ce-8ea8203d9114/artifacts/56e2640fd976e025626458b056be598ebd9a122e52f4e7a35d83946c88e03e4f.zip
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.3073391Z Starting download of artifact to: /home/runner/work/lrc-s7-lean-replay/lrc-s7-lean-replay/out/in
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.4812359Z Redirecting to blob download url: https://productionresultssa30.blob.core.windows.net/actions-results/b8a38a4f-4aaa-46a3-b285-4a6998257666/workflow-job-run-627568a7-c474-5ad6-92a5-0cb1a6143c53/artifacts/2c69b2649cfedc3ba1aa6fa2474531873452c758a5718ef860ae24c047ef6b1d.zip
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.4813631Z Starting download of artifact to: /home/runner/work/lrc-s7-lean-replay/lrc-s7-lean-replay/out/in
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.4856141Z Redirecting to blob download url: https://productionresultssa30.blob.core.windows.net/actions-results/b8a38a4f-4aaa-46a3-b285-4a6998257666/workflow-job-run-36395947-07e8-51b4-9bc4-a64d9c285829/artifacts/ff261bcc54fdcca9ab75212b20d964f7a83f69048e70226ebafa3c838bd6c9f3.zip
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.4858611Z Starting download of artifact to: /home/runner/work/lrc-s7-lean-replay/lrc-s7-lean-replay/out/in
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.4947226Z Redirecting to blob download url: https://productionresultssa30.blob.core.windows.net/actions-results/b8a38a4f-4aaa-46a3-b285-4a6998257666/workflow-job-run-96acd1f0-be61-50d7-b30f-da6adc41a597/artifacts/31a8a3bfc91bf7612f0dd2265d749c6bc04b4bf31472cecf37b5ca7c4e92b837.zip
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.4948868Z Starting download of artifact to: /home/runner/work/lrc-s7-lean-replay/lrc-s7-lean-replay/out/in
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.4987933Z Redirecting to blob download url: https://productionresultssa30.blob.core.windows.net/actions-results/b8a38a4f-4aaa-46a3-b285-4a6998257666/workflow-job-run-ab66926c-c795-5d84-a29f-2e4ceb930931/artifacts/266ae0aca983037806e56e56d0e2b4dafdc25f66bd3a1ba84ae2822a0f928402.zip
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.4989551Z Starting download of artifact to: /home/runner/work/lrc-s7-lean-replay/lrc-s7-lean-replay/out/in
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.5053260Z Redirecting to blob download url: https://productionresultssa30.blob.core.windows.net/actions-results/b8a38a4f-4aaa-46a3-b285-4a6998257666/workflow-job-run-021897da-11fc-5c44-a6a7-701626b15aa1/artifacts/5de4114f1299c128b76c235c6b74d1ba500ee9f113d6da6e1383d3af1492d279.zip
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.5054695Z Starting download of artifact to: /home/runner/work/lrc-s7-lean-replay/lrc-s7-lean-replay/out/in
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.5080138Z Redirecting to blob download url: https://productionresultssa30.blob.core.windows.net/actions-results/b8a38a4f-4aaa-46a3-b285-4a6998257666/workflow-job-run-c80906fb-4f17-5c85-b434-340c909eabb9/artifacts/7c3d61ba838a4ad3719d4884fb006148e22e0d643891b67703ec56c056979d2f.zip
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.5081528Z Starting download of artifact to: /home/runner/work/lrc-s7-lean-replay/lrc-s7-lean-replay/out/in
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.5162223Z (node:2685) [DEP0005] DeprecationWarning: Buffer() is deprecated due to security and usability issues. Please use the Buffer.alloc(), Buffer.allocUnsafe(), or Buffer.from() methods instead.
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.5225482Z Redirecting to blob download url: https://productionresultssa30.blob.core.windows.net/actions-results/b8a38a4f-4aaa-46a3-b285-4a6998257666/workflow-job-run-8ab3b111-2020-587b-8cb1-26e8f42b7da0/artifacts/5ec1e9962c86a047fd1e03229d55c85411f6305c5b69207150ff15de4365b1fb.zip
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.5226897Z Starting download of artifact to: /home/runner/work/lrc-s7-lean-replay/lrc-s7-lean-replay/out/in
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.5251477Z Redirecting to blob download url: https://productionresultssa30.blob.core.windows.net/actions-results/b8a38a4f-4aaa-46a3-b285-4a6998257666/workflow-job-run-013a697d-0f0b-55c7-ac56-7b5560419e30/artifacts/8c488d5eb1a9d333caea72d99e686a40bb134785b29e07f5bf1b537a0d4bf076.zip
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.5252618Z Starting download of artifact to: /home/runner/work/lrc-s7-lean-replay/lrc-s7-lean-replay/out/in
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.5264501Z Redirecting to blob download url: https://productionresultssa30.blob.core.windows.net/actions-results/b8a38a4f-4aaa-46a3-b285-4a6998257666/workflow-job-run-93177834-ff85-5636-b740-7ac885dd5c3b/artifacts/35774b0a40ce1da441bf5434624b7ae647e1dbd802fd57b442e3c56157f2acff.zip
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.5265686Z Starting download of artifact to: /home/runner/work/lrc-s7-lean-replay/lrc-s7-lean-replay/out/in
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.5275690Z Redirecting to blob download url: https://productionresultssa30.blob.core.windows.net/actions-results/b8a38a4f-4aaa-46a3-b285-4a6998257666/workflow-job-run-46ee5b38-3c8d-5859-88b2-6f158fd6c072/artifacts/9858024d0bfefb394552b8f642b3769228db861a453e46de973f0bd4ea0b949b.zip
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.5276833Z Starting download of artifact to: /home/runner/work/lrc-s7-lean-replay/lrc-s7-lean-replay/out/in
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.5286335Z Redirecting to blob download url: https://productionresultssa30.blob.core.windows.net/actions-results/b8a38a4f-4aaa-46a3-b285-4a6998257666/workflow-job-run-1684bded-f1e5-5e39-a8c4-0b24a31b46c0/artifacts/6e2d12bfd4516e19c9abacde9bc6e46114b4377eed14bcf792820968781c971b.zip
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.5287806Z Starting download of artifact to: /home/runner/work/lrc-s7-lean-replay/lrc-s7-lean-replay/out/in
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.5303184Z Redirecting to blob download url: https://productionresultssa30.blob.core.windows.net/actions-results/b8a38a4f-4aaa-46a3-b285-4a6998257666/workflow-job-run-a3971365-026d-5db4-b1f8-469deb7b5fea/artifacts/ff1c339a005594e863470d93e73e8b13c04c1f73fd9a632f0cd1b058108e730d.zip
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.5304701Z Starting download of artifact to: /home/runner/work/lrc-s7-lean-replay/lrc-s7-lean-replay/out/in
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.5317589Z Redirecting to blob download url: https://productionresultssa30.blob.core.windows.net/actions-results/b8a38a4f-4aaa-46a3-b285-4a6998257666/workflow-job-run-e0987b2f-1308-5c87-8401-b8d95944784f/artifacts/646c6b5d24b86bb4cedfc0eedf6c45b89a4e417e6d7f07377ec4e1ad17a0edf2.zip
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.5319265Z Starting download of artifact to: /home/runner/work/lrc-s7-lean-replay/lrc-s7-lean-replay/out/in
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.5343841Z Redirecting to blob download url: https://productionresultssa30.blob.core.windows.net/actions-results/b8a38a4f-4aaa-46a3-b285-4a6998257666/workflow-job-run-56d02bc8-27d0-5bb0-8065-39212c6c31be/artifacts/23ea63c7c73b078edcf5897e8c3c97f4777350f603e2dbeff2a6214260479041.zip
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.5345923Z Starting download of artifact to: /home/runner/work/lrc-s7-lean-replay/lrc-s7-lean-replay/out/in
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.5359825Z Redirecting to blob download url: https://productionresultssa30.blob.core.windows.net/actions-results/b8a38a4f-4aaa-46a3-b285-4a6998257666/workflow-job-run-644a6f75-1c15-58d8-956a-6e208289d437/artifacts/99fedfce5a8a250c732f12c5b5be9ccdce342b734793ba298188a2228d8c332b.zip
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.5361040Z Starting download of artifact to: /home/runner/work/lrc-s7-lean-replay/lrc-s7-lean-replay/out/in
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.5392696Z Redirecting to blob download url: https://productionresultssa30.blob.core.windows.net/actions-results/b8a38a4f-4aaa-46a3-b285-4a6998257666/workflow-job-run-021a1828-4287-5ae2-8fb7-1a65e2d1e9a9/artifacts/d748162ca9b365a6ac2f231c08d32ff76ba45363291cace328c0cfa64958d406.zip
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.5394623Z Starting download of artifact to: /home/runner/work/lrc-s7-lean-replay/lrc-s7-lean-replay/out/in
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.5439738Z Redirecting to blob download url: https://productionresultssa30.blob.core.windows.net/actions-results/b8a38a4f-4aaa-46a3-b285-4a6998257666/workflow-job-run-db460a1e-56ca-5715-a9cb-89636eaba7fb/artifacts/7398108324c927131edc1eca30372d20e53ce6535feb52045325ffb67d4009a9.zip
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.5441021Z Starting download of artifact to: /home/runner/work/lrc-s7-lean-replay/lrc-s7-lean-replay/out/in
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.5453189Z Redirecting to blob download url: https://productionresultssa30.blob.core.windows.net/actions-results/b8a38a4f-4aaa-46a3-b285-4a6998257666/workflow-job-run-67b59b20-5aaa-5a2c-8b75-6f3060f7e6ea/artifacts/513b5985f68df27f63ba304f19f32e58345d65f10aec115ff3a77de28b496591.zip
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.5455490Z Starting download of artifact to: /home/runner/work/lrc-s7-lean-replay/lrc-s7-lean-replay/out/in
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.5467053Z Redirecting to blob download url: https://productionresultssa30.blob.core.windows.net/actions-results/b8a38a4f-4aaa-46a3-b285-4a6998257666/workflow-job-run-0d64e827-0322-5cd1-ab04-9188af58657e/artifacts/56aa638ebb32ea60770fddb54e2ff78983054536e8b57d24c7bf0ca6e8b5536c.zip
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.5468703Z Starting download of artifact to: /home/runner/work/lrc-s7-lean-replay/lrc-s7-lean-replay/out/in
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.5522046Z Redirecting to blob download url: https://productionresultssa30.blob.core.windows.net/actions-results/b8a38a4f-4aaa-46a3-b285-4a6998257666/workflow-job-run-0ab3281b-290d-524b-86b5-70b55537c251/artifacts/1f57dd830fae62aae1f14679e2a9284f549cba9ecedf6364336198ae5dc22df9.zip
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.5523611Z Starting download of artifact to: /home/runner/work/lrc-s7-lean-replay/lrc-s7-lean-replay/out/in
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.5580820Z Redirecting to blob download url: https://productionresultssa30.blob.core.windows.net/actions-results/b8a38a4f-4aaa-46a3-b285-4a6998257666/workflow-job-run-ed1c01bd-03fe-50fb-a626-7d2bc82af6f6/artifacts/29915d59c7489660b26852bc8c7410489a1502f1d400052758b135e665a05b87.zip
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.5581990Z Starting download of artifact to: /home/runner/work/lrc-s7-lean-replay/lrc-s7-lean-replay/out/in
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.5639515Z Redirecting to blob download url: https://productionresultssa30.blob.core.windows.net/actions-results/b8a38a4f-4aaa-46a3-b285-4a6998257666/workflow-job-run-2ed03507-b7b2-52d7-b701-6b7f02685d4c/artifacts/321ffe84b7d03c1508d642c7a80cce7d707b1b07a79322a8ff36b9face5201bd.zip
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.5641324Z Starting download of artifact to: /home/runner/work/lrc-s7-lean-replay/lrc-s7-lean-replay/out/in
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.5667192Z Redirecting to blob download url: https://productionresultssa30.blob.core.windows.net/actions-results/b8a38a4f-4aaa-46a3-b285-4a6998257666/workflow-job-run-8ac827b8-4d1e-5861-95fb-b973663be9dd/artifacts/ffc70b10b7e744f950c81d74cae171dc15350a7de3db8b4913abcd4d10af4b4e.zip
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.5669003Z Starting download of artifact to: /home/runner/work/lrc-s7-lean-replay/lrc-s7-lean-replay/out/in
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.5680556Z Redirecting to blob download url: https://productionresultssa30.blob.core.windows.net/actions-results/b8a38a4f-4aaa-46a3-b285-4a6998257666/workflow-job-run-c2968c78-4182-5262-b2e5-9d98b796fca5/artifacts/9bdae0f9d43c4ad76a28ff4954a7748edbc54fe4fcbdadc9e919b029c3578b9d.zip
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.5681846Z Starting download of artifact to: /home/runner/work/lrc-s7-lean-replay/lrc-s7-lean-replay/out/in
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.5723750Z Redirecting to blob download url: https://productionresultssa30.blob.core.windows.net/actions-results/b8a38a4f-4aaa-46a3-b285-4a6998257666/workflow-job-run-697e6ff7-cd49-5d5c-a1fe-e6c0f5519c7a/artifacts/7c421d436fbd1c8e765e8a4590713af809273a56150c319caca6bb9be1893c85.zip
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.5724894Z Starting download of artifact to: /home/runner/work/lrc-s7-lean-replay/lrc-s7-lean-replay/out/in
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.5748705Z Redirecting to blob download url: https://productionresultssa30.blob.core.windows.net/actions-results/b8a38a4f-4aaa-46a3-b285-4a6998257666/workflow-job-run-91cd3c2f-9c82-51e8-b2c5-80ca3b3941c5/artifacts/173aeee8e04ddda1db5e035d293642e8ee9bc76f7a862171ff11c46e98d66eb5.zip
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.5750550Z Starting download of artifact to: /home/runner/work/lrc-s7-lean-replay/lrc-s7-lean-replay/out/in
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.6204506Z Redirecting to blob download url: https://productionresultssa30.blob.core.windows.net/actions-results/b8a38a4f-4aaa-46a3-b285-4a6998257666/workflow-job-run-92229c7c-827d-54eb-a82a-6ab93ffb6135/artifacts/cb2e79ff142f64a2aece5d8156abeae1c5cb9d5409b71877ef5b39273d518fc1.zip
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.6205888Z Starting download of artifact to: /home/runner/work/lrc-s7-lean-replay/lrc-s7-lean-replay/out/in
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.6344403Z Redirecting to blob download url: https://productionresultssa30.blob.core.windows.net/actions-results/b8a38a4f-4aaa-46a3-b285-4a6998257666/workflow-job-run-c94cf230-a10a-5d4a-9366-85040a673b0a/artifacts/24e68d0a49a81d2a1fa8091368b366fcf41510a892c0a836e811887dcd9b1a18.zip
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.6345931Z Starting download of artifact to: /home/runner/work/lrc-s7-lean-replay/lrc-s7-lean-replay/out/in
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.7146613Z SHA256 digest of downloaded artifact is 5cbc104f0ae6a408ae9d532c1b00c50932471fa5e883b987d00585e54a2424b3
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.7147490Z Artifact download completed successfully.
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.8218089Z SHA256 digest of downloaded artifact is e0d1f28ab1ee463eb4d21b8649744f6f2bb2deac0fe5ddac3651591f0c3c49ad
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.8218952Z Artifact download completed successfully.
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.8604992Z SHA256 digest of downloaded artifact is 30c682669d9d2257323a1492163cd808fa9f993230c0706b2b5f27676651b6ae
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.8605820Z Artifact download completed successfully.
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.8714032Z SHA256 digest of downloaded artifact is 3d419151d612bfeb092b1658627dc49c5dab8bd7798a28fc546c89e6a6e1d2d2
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.8714693Z Artifact download completed successfully.
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.8986468Z SHA256 digest of downloaded artifact is 4570cc458395f95ed72dda514a242a789c5a7b2c88148cac326f12cfa55fa580
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.8987572Z Artifact download completed successfully.
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.8997620Z SHA256 digest of downloaded artifact is cd6b56bbcb8fa9c5f289de63111d61b017c10bf25f680ab03d7189a1699d454a
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.8998462Z Artifact download completed successfully.
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.9261156Z SHA256 digest of downloaded artifact is 564927b358fd3ab999b7beae25818aa783d28e733e8b9f05c53d30ec499eb4c6
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.9262174Z Artifact download completed successfully.
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.9381022Z SHA256 digest of downloaded artifact is da092da1be260c90a92abfa11788d65c3bf0a322686714a4cc3a5f6d437e19e9
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.9392096Z Artifact download completed successfully.
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.9618598Z SHA256 digest of downloaded artifact is d2b793799eec829e17d5f641ee75f120ef037daedc152723ab6f1deee7d249ff
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.9648045Z Artifact download completed successfully.
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.9654518Z SHA256 digest of downloaded artifact is 0ddfee2695b48d2b1e87b594b9c5b3291f1ed02df9f44430e90c4983a95726f5
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.9655737Z Artifact download completed successfully.
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.9656691Z SHA256 digest of downloaded artifact is 8f7a722e77e810dfe01d5bd574404e44022488ec850d839a87c3f1b2ae6f4c45
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.9657804Z Artifact download completed successfully.
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.9658712Z SHA256 digest of downloaded artifact is badec1c05f55707732a456ec3c53b6ff53dc51d7ed38bfb6db22de984af70bbf
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.9659590Z Artifact download completed successfully.
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.9716286Z SHA256 digest of downloaded artifact is 8c49b3769ac5632a5a205254922777bc546188e2a40a4edc47e71898a0a0c9bc
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.9719850Z Artifact download completed successfully.
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.9729899Z SHA256 digest of downloaded artifact is afaa677d776873e0041bd9e643035fa53d45e998a18135d879c6a910ff3a1731
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.9743838Z Artifact download completed successfully.
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.9744599Z SHA256 digest of downloaded artifact is abd73e64f24c675519d7eeddd75aff432ff1e2c458f9ef26395f680fbc021e1a
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.9746004Z Artifact download completed successfully.
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.9762400Z SHA256 digest of downloaded artifact is 7c89b650a1e5def3e8b5aba3aa85b279627d8b7b69f8a640b50c1e954a533d87
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.9763495Z Artifact download completed successfully.
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.9808334Z SHA256 digest of downloaded artifact is 41c3d8ae012efc1b1b7b8c456a5842fd8cde53b72ab2202a7e4aa9cbaa3c3d25
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.9813188Z Artifact download completed successfully.
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.9814344Z SHA256 digest of downloaded artifact is 6d809e4d30ea9ff09c4f94a9c3b3377c24c61baa661d3c2540d04f6746e1f014
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.9815190Z Artifact download completed successfully.
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.9816001Z SHA256 digest of downloaded artifact is 7e9dede01d285fa9c3b9e364fab423782e3b14b8329605c7adfb84bc599e5604
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.9817789Z Artifact download completed successfully.
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.9819091Z SHA256 digest of downloaded artifact is 171faab5fe0644ac178956ce23fee163db9bcfa69c03ad0f0745ee0909da0bfc
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.9819886Z Artifact download completed successfully.
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.9828835Z SHA256 digest of downloaded artifact is 3f7605882674e437b2fa19211e2d44b78a30c69f012cb3fa5692bed1f098fb26
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.9829672Z Artifact download completed successfully.
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.9830598Z SHA256 digest of downloaded artifact is 62db0946bc934ba906a4e3d816dca204cbdc5beb2c2c3fe5143b1ff5d6481df6
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.9831515Z Artifact download completed successfully.
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.9844291Z SHA256 digest of downloaded artifact is 83c156cd94c50f4e0e42e318ce4daa7a5dc745ca2e0d7370f351b9921477bf7b
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.9850254Z Artifact download completed successfully.
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.9863521Z SHA256 digest of downloaded artifact is 0d14310fff22832400ac0c9713c775b538a7859edf1eb2f77a02bd26dfa6a6bb
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.9864291Z Artifact download completed successfully.
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.9876179Z SHA256 digest of downloaded artifact is fa7542ac797a30aafa1d92e647466c5a3e77441aa21a94481de9919d73a4d9b1
+final	Run actions/download-artifact@v4	2026-12-28T12:23:37.9876966Z Artifact download completed successfully.
+final	Run actions/download-artifact@v4	2026-12-28T12:23:38.0086086Z SHA256 digest of downloaded artifact is 066a6c553d33c95671ab58e48f9894693f08e6948a85a073b372b5b084bf231e
+final	Run actions/download-artifact@v4	2026-12-28T12:23:38.0086937Z Artifact download completed successfully.
+final	Run actions/download-artifact@v4	2026-12-28T12:23:38.0090476Z SHA256 digest of downloaded artifact is 46ef67b42563e53f54ee6a31e847704a6ff16015be0c9dbc56927d3b77d5cfd6
+final	Run actions/download-artifact@v4	2026-12-28T12:23:38.0091217Z Artifact download completed successfully.
+final	Run actions/download-artifact@v4	2026-12-28T12:23:38.0205677Z SHA256 digest of downloaded artifact is 8f2f744506428c521ea250d5e7b316d1501fe5cf24a8c5204994fb6867a83281
+final	Run actions/download-artifact@v4	2026-12-28T12:23:38.0206359Z Artifact download completed successfully.
+final	Run actions/download-artifact@v4	2026-12-28T12:23:38.0314430Z SHA256 digest of downloaded artifact is 6db1c378de75e35c6c5a42b38065f4b7d497f6af970885fc0a6aad1cb1b49c08
+final	Run actions/download-artifact@v4	2026-12-28T12:23:38.0315098Z Artifact download completed successfully.
+final	Run actions/download-artifact@v4	2026-12-28T12:23:38.0315438Z Total of 29 artifact(s) downloaded
+final	Run actions/download-artifact@v4	2026-12-28T12:23:38.0320003Z Download artifact has finished successfully
+final	Run actions/download-artifact@v4	﻿2026-12-28T12:23:38.0765303Z ##[group]Run actions/download-artifact@v4
+final	Run actions/download-artifact@v4	2026-12-28T12:23:38.0765704Z with:
+final	Run actions/download-artifact@v4	2026-12-28T12:23:38.0766020Z   pattern: n7oleans-chunk-rerun-*
+final	Run actions/download-artifact@v4	2026-12-28T12:23:38.0766340Z   merge-multiple: true
+final	Run actions/download-artifact@v4	2026-12-28T12:23:38.0766714Z   path: out/in
+final	Run actions/download-artifact@v4	2026-12-28T12:23:38.0766976Z   run-id: 52257337544
+final	Run actions/download-artifact@v4	2026-12-28T12:23:38.0770661Z   github-token: ***
+final	Run actions/download-artifact@v4	2026-12-28T12:23:38.0770974Z   repository: ElVec1o/lrc-s7-lean-replay
+final	Run actions/download-artifact@v4	2026-12-28T12:23:38.0771661Z env:
+final	Run actions/download-artifact@v4	2026-12-28T12:23:38.0774170Z   GH_TOKEN: ***
+final	Run actions/download-artifact@v4	2026-12-28T12:23:38.0774446Z   STREAMS_TAG: streams-v1
+final	Run actions/download-artifact@v4	2026-12-28T12:23:38.0774731Z   TESTFLAG: 
+final	Run actions/download-artifact@v4	2026-12-28T12:23:38.0774982Z ##[endgroup]
+final	Run actions/download-artifact@v4	2026-12-28T12:23:38.2050487Z Fetching artifact list for workflow run 52257337544 in repository ElVec1o/lrc-s7-lean-replay
+final	Run actions/download-artifact@v4	2026-12-28T12:23:38.2125248Z (node:2697) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+final	Run actions/download-artifact@v4	2026-12-28T12:23:38.2125939Z (Use `node --trace-deprecation ...` to show where the warning was created)
+final	Run actions/download-artifact@v4	2026-12-28T12:23:38.2287420Z (node:2697) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+final	Run actions/download-artifact@v4	2026-12-28T12:23:38.5795548Z Found 32 artifact(s)
+final	Run actions/download-artifact@v4	2026-12-28T12:23:38.5796395Z Filtering artifacts by pattern 'n7oleans-chunk-rerun-*'
+final	Run actions/download-artifact@v4	2026-12-28T12:23:38.5813289Z Preparing to download the following artifacts:
+final	Run actions/download-artifact@v4	2026-12-28T12:23:38.5814261Z - n7oleans-chunk-rerun-3 (ID: 18048651488, Size: 18340, Expected Digest: sha256:f9529cbeac6d30491c74a171c87a3dbdef7ba6955b445011b8237b589c21b6e1)
+final	Run actions/download-artifact@v4	2026-12-28T12:23:38.5815357Z - n7oleans-chunk-rerun-1 (ID: 18047656077, Size: 19087, Expected Digest: sha256:f22e39be7fccecdeba4e17eee69976f553d6626d26d284c2b5b97bc813f33800)
+final	Run actions/download-artifact@v4	2026-12-28T12:23:38.5816206Z - n7oleans-chunk-rerun-10 (ID: 18046137378, Size: 17452, Expected Digest: sha256:9624e0d6758401e9d87d3fc3b24e375f4e3e120d622f2c0ec8c97c677dbd6e42)
+final	Run actions/download-artifact@v4	2026-12-28T12:23:38.5817205Z - n7oleans-chunk-rerun-12 (ID: 18045260110, Size: 17366, Expected Digest: sha256:8f513faee7d9d26af4ad4265f96b9347dda2d60bd03efed3495bd06292a48c55)
+final	Run actions/download-artifact@v4	2026-12-28T12:23:38.5818180Z - n7oleans-chunk-rerun-15 (ID: 18044634675, Size: 17581, Expected Digest: sha256:26d46513c067147af28417b8bc640fbf822b6581f7ee7ca634790df4f665ef0c)
+final	Run actions/download-artifact@v4	2026-12-28T12:23:38.5818987Z - n7oleans-chunk-rerun-13 (ID: 18044424115, Size: 17201, Expected Digest: sha256:c5b7f0615493399967aa11c3cca3d2f842badfcd5ce53e7530b776ef6051b7de)
+final	Run actions/download-artifact@v4	2026-12-28T12:23:38.5820008Z - n7oleans-chunk-rerun-14 (ID: 18044048609, Size: 17340, Expected Digest: sha256:173d8fb28a0dd65cf655b218387e73b0f587724515a4aa89236b27896585d743)
+final	Run actions/download-artifact@v4	2026-12-28T12:23:38.5821487Z - n7oleans-chunk-rerun-0 (ID: 18043396605, Size: 18611, Expected Digest: sha256:fd7452738afd1fdbbff7dd701e286288c9a3a7a00692c34399ac5887b00f44a7)
+final	Run actions/download-artifact@v4	2026-12-28T12:23:38.5822750Z - n7oleans-chunk-rerun-11 (ID: 18042619355, Size: 17167, Expected Digest: sha256:31c6eda984db4eacc20c894362e7415df5fac576c75aeb5d19098ffb320b6e0a)
+final	Run actions/download-artifact@v4	2026-12-28T12:23:38.5823595Z - n7oleans-chunk-rerun-7 (ID: 18041857393, Size: 17288, Expected Digest: sha256:6153e41e112edac1d76074996eaff179bb2580f70161461c3f5651f09e5db0a8)
+final	Run actions/download-artifact@v4	2026-12-28T12:23:38.5824843Z - n7oleans-chunk-rerun-9 (ID: 18037666468, Size: 17248, Expected Digest: sha256:8d064b2144c166c058d765d25cc69ab337a50fd7cef12028200cb8f5d63c5f7a)
+final	Run actions/download-artifact@v4	2026-12-28T12:23:38.5825696Z - n7oleans-chunk-rerun-8 (ID: 18036987521, Size: 17727, Expected Digest: sha256:8fd1016bde19d2b07512ffce8ce92cc0fc20ef2ac898d68b086e3950fb027a89)
+final	Run actions/download-artifact@v4	2026-12-28T12:23:38.5826501Z - n7oleans-chunk-rerun-6 (ID: 18036900967, Size: 17265, Expected Digest: sha256:cb83d80e65ee2d966b6a4ad5cf9ac96bcec44b30d319a2e2600a69e17e81e50e)
+final	Run actions/download-artifact@v4	2026-12-28T12:23:38.5827815Z - n7oleans-chunk-rerun-2 (ID: 18036275768, Size: 18133, Expected Digest: sha256:aba1cb44d6c8d23ebbb923384f841bdb06aace4dad1def3cfcf4b14c3a564a46)
+final	Run actions/download-artifact@v4	2026-12-28T12:23:38.5828784Z - n7oleans-chunk-rerun-5 (ID: 18035637052, Size: 17977, Expected Digest: sha256:fe4e2b7206401304cd2f8e5e08d98ece4d721082a8b884be36334e11e89b3501)
+final	Run actions/download-artifact@v4	2026-12-28T12:23:38.5829901Z - n7oleans-chunk-rerun-4 (ID: 18035417363, Size: 17684, Expected Digest: sha256:11a2986edd64a9758c8b20946e7e7670325bc88409eefb842db3760c8dc536af)
+final	Run actions/download-artifact@v4	2026-12-28T12:23:38.5858200Z Downloading artifact '18048651488' from 'ElVec1o/lrc-s7-lean-replay'
+final	Run actions/download-artifact@v4	2026-12-28T12:23:38.5896050Z Downloading artifact '18047656077' from 'ElVec1o/lrc-s7-lean-replay'
+final	Run actions/download-artifact@v4	2026-12-28T12:23:38.5947639Z Downloading artifact '18046137378' from 'ElVec1o/lrc-s7-lean-replay'
+final	Run actions/download-artifact@v4	2026-12-28T12:23:38.6006396Z Downloading artifact '18045260110' from 'ElVec1o/lrc-s7-lean-replay'
+final	Run actions/download-artifact@v4	2026-12-28T12:23:38.6050680Z Downloading artifact '18044634675' from 'ElVec1o/lrc-s7-lean-replay'
+final	Run actions/download-artifact@v4	2026-12-28T12:23:38.6102795Z Downloading artifact '18044424115' from 'ElVec1o/lrc-s7-lean-replay'
+final	Run actions/download-artifact@v4	2026-12-28T12:23:38.6154639Z Downloading artifact '18044048609' from 'ElVec1o/lrc-s7-lean-replay'
+final	Run actions/download-artifact@v4	2026-12-28T12:23:38.6198235Z Downloading artifact '18043396605' from 'ElVec1o/lrc-s7-lean-replay'
+final	Run actions/download-artifact@v4	2026-12-28T12:23:38.6201253Z Downloading artifact '18042619355' from 'ElVec1o/lrc-s7-lean-replay'
+final	Run actions/download-artifact@v4	2026-12-28T12:23:38.6251729Z Downloading artifact '18041857393' from 'ElVec1o/lrc-s7-lean-replay'
+final	Run actions/download-artifact@v4	2026-12-28T12:23:38.6273629Z Downloading artifact '18037666468' from 'ElVec1o/lrc-s7-lean-replay'
+final	Run actions/download-artifact@v4	2026-12-28T12:23:38.6294171Z Downloading artifact '18036987521' from 'ElVec1o/lrc-s7-lean-replay'
+final	Run actions/download-artifact@v4	2026-12-28T12:23:38.6317264Z Downloading artifact '18036900967' from 'ElVec1o/lrc-s7-lean-replay'
+final	Run actions/download-artifact@v4	2026-12-28T12:23:38.6398057Z Downloading artifact '18036275768' from 'ElVec1o/lrc-s7-lean-replay'
+final	Run actions/download-artifact@v4	2026-12-28T12:23:38.6399288Z Downloading artifact '18035637052' from 'ElVec1o/lrc-s7-lean-replay'
+final	Run actions/download-artifact@v4	2026-12-28T12:23:38.6417920Z Downloading artifact '18035417363' from 'ElVec1o/lrc-s7-lean-replay'
+final	Run actions/download-artifact@v4	2026-12-28T12:23:38.9060333Z Redirecting to blob download url: https://productionresultssa15.blob.core.windows.net/actions-results/710ef941-917e-413a-8d10-67bfab220d4d/workflow-job-run-fb2895e1-a950-55f2-81b4-c201174c34e0/artifacts/de3fae820f3f5e31557c65f0c445a4bf389a197e7218d39303ebd75465f33e93.zip
+final	Run actions/download-artifact@v4	2026-12-28T12:23:38.9062295Z Starting download of artifact to: /home/runner/work/lrc-s7-lean-replay/lrc-s7-lean-replay/out/in
+final	Run actions/download-artifact@v4	2026-12-28T12:23:39.0381259Z Redirecting to blob download url: https://productionresultssa15.blob.core.windows.net/actions-results/710ef941-917e-413a-8d10-67bfab220d4d/workflow-job-run-b3c485f3-2236-52a8-9492-f3d68dd2a8b2/artifacts/9eecaba57189811a35bffa14559aa47a6fbd03ecbacab9f110c5023baadfe94c.zip
+final	Run actions/download-artifact@v4	2026-12-28T12:23:39.0383296Z Starting download of artifact to: /home/runner/work/lrc-s7-lean-replay/lrc-s7-lean-replay/out/in
+final	Run actions/download-artifact@v4	2026-12-28T12:23:39.0407729Z Redirecting to blob download url: https://productionresultssa15.blob.core.windows.net/actions-results/710ef941-917e-413a-8d10-67bfab220d4d/workflow-job-run-db24aed4-5175-5748-88a2-7a0e2bb76162/artifacts/d92aea0ce19fce1b03b4d6fa6fd47c4bdfc33577ac37522bc74edd5435f8ceac.zip
+final	Run actions/download-artifact@v4	2026-12-28T12:23:39.0409309Z Starting download of artifact to: /home/runner/work/lrc-s7-lean-replay/lrc-s7-lean-replay/out/in
+final	Run actions/download-artifact@v4	2026-12-28T12:23:39.0420298Z Redirecting to blob download url: https://productionresultssa15.blob.core.windows.net/actions-results/710ef941-917e-413a-8d10-67bfab220d4d/workflow-job-run-c98e43b6-8da2-5118-aaed-8174efa6c2d2/artifacts/10783f9d397191b930e2e55e159363678e4e4adeacf86eb2832e20ec6ad7ae3e.zip
+final	Run actions/download-artifact@v4	2026-12-28T12:23:39.0422258Z Starting download of artifact to: /home/runner/work/lrc-s7-lean-replay/lrc-s7-lean-replay/out/in
+final	Run actions/download-artifact@v4	2026-12-28T12:23:39.0450355Z Redirecting to blob download url: https://productionresultssa15.blob.core.windows.net/actions-results/710ef941-917e-413a-8d10-67bfab220d4d/workflow-job-run-bcd332cd-0cde-5fef-a84d-7fa1d2858672/artifacts/a9b85a260b39012e02f4e158f4d8c13e59b1d6ec449b8ef67e07529be507ee95.zip
+final	Run actions/download-artifact@v4	2026-12-28T12:23:39.0452252Z Starting download of artifact to: /home/runner/work/lrc-s7-lean-replay/lrc-s7-lean-replay/out/in
+final	Run actions/download-artifact@v4	2026-12-28T12:23:39.0462832Z Redirecting to blob download url: https://productionresultssa15.blob.core.windows.net/actions-results/710ef941-917e-413a-8d10-67bfab220d4d/workflow-job-run-e6419a63-174d-58a3-805e-b0c215aeb7cc/artifacts/65b365fa7264f13d367efe40a7a1808187222b5a66a27f8dc8d6784f8192a8c1.zip
+final	Run actions/download-artifact@v4	2026-12-28T12:23:39.0464902Z Starting download of artifact to: /home/runner/work/lrc-s7-lean-replay/lrc-s7-lean-replay/out/in
+final	Run actions/download-artifact@v4	2026-12-28T12:23:39.0479842Z Redirecting to blob download url: https://productionresultssa15.blob.core.windows.net/actions-results/710ef941-917e-413a-8d10-67bfab220d4d/workflow-job-run-b2a230ba-4808-51b1-bae3-524aebe2a957/artifacts/afd1e4aba74238bb5b7e51ed7b23ff3a5200b76284d1edf70ca26ee3893420ce.zip
+final	Run actions/download-artifact@v4	2026-12-28T12:23:39.0481742Z Starting download of artifact to: /home/runner/work/lrc-s7-lean-replay/lrc-s7-lean-replay/out/in
+final	Run actions/download-artifact@v4	2026-12-28T12:23:39.0510737Z Redirecting to blob download url: https://productionresultssa15.blob.core.windows.net/actions-results/710ef941-917e-413a-8d10-67bfab220d4d/workflow-job-run-923371eb-45d6-5bd5-a148-77a03f4e539a/artifacts/215de5817b118e7c1be57b7e9cc898ee18f6f4300c005f675ee3cf805a91329b.zip
+final	Run actions/download-artifact@v4	2026-12-28T12:23:39.0512279Z Starting download of artifact to: /home/runner/work/lrc-s7-lean-replay/lrc-s7-lean-replay/out/in
+final	Run actions/download-artifact@v4	2026-12-28T12:23:39.0525151Z Redirecting to blob download url: https://productionresultssa15.blob.core.windows.net/actions-results/710ef941-917e-413a-8d10-67bfab220d4d/workflow-job-run-5a3cf2fd-c457-55df-9a95-1133637c753e/artifacts/c8ecc98a9f4343d90a5c77f92f1aff09a5b250a6f4c0e92fafb9b226c02faddc.zip
+final	Run actions/download-artifact@v4	2026-12-28T12:23:39.0526394Z Starting download of artifact to: /home/runner/work/lrc-s7-lean-replay/lrc-s7-lean-replay/out/in
+final	Run actions/download-artifact@v4	2026-12-28T12:23:39.0601286Z Redirecting to blob download url: https://productionresultssa15.blob.core.windows.net/actions-results/710ef941-917e-413a-8d10-67bfab220d4d/workflow-job-run-33541e34-29e6-5493-badf-3796f83fe0d5/artifacts/d246e30daf4f240d59a71e8ac3787c260ba0e2681845823c5b671ded38ffabe0.zip
+final	Run actions/download-artifact@v4	2026-12-28T12:23:39.0603168Z Starting download of artifact to: /home/runner/work/lrc-s7-lean-replay/lrc-s7-lean-replay/out/in
+final	Run actions/download-artifact@v4	2026-12-28T12:23:39.0621707Z Redirecting to blob download url: https://productionresultssa15.blob.core.windows.net/actions-results/710ef941-917e-413a-8d10-67bfab220d4d/workflow-job-run-c7e3ae5d-4719-5231-a020-8ac71e05759f/artifacts/56719e1f126e583c7cb98ea4a1218490f285d62828792a7ccabde6f3449e548a.zip
+final	Run actions/download-artifact@v4	2026-12-28T12:23:39.0623228Z Starting download of artifact to: /home/runner/work/lrc-s7-lean-replay/lrc-s7-lean-replay/out/in
+final	Run actions/download-artifact@v4	2026-12-28T12:23:39.0640229Z Redirecting to blob download url: https://productionresultssa15.blob.core.windows.net/actions-results/710ef941-917e-413a-8d10-67bfab220d4d/workflow-job-run-a48c8954-32b1-5663-8a4b-15672595a6ff/artifacts/191420ed1888812e81c08229b3cad9ed90ed961553a02b8250b65edc7383d50d.zip
+final	Run actions/download-artifact@v4	2026-12-28T12:23:39.0641343Z Starting download of artifact to: /home/runner/work/lrc-s7-lean-replay/lrc-s7-lean-replay/out/in
+final	Run actions/download-artifact@v4	2026-12-28T12:23:39.0681490Z Redirecting to blob download url: https://productionresultssa15.blob.core.windows.net/actions-results/710ef941-917e-413a-8d10-67bfab220d4d/workflow-job-run-b0270919-cace-5039-b3bb-5554834ee7bb/artifacts/f5e77ae0b24b82f38af56d99a46277b6caa069198620c3f613abdaa9fbe73de7.zip
+final	Run actions/download-artifact@v4	2026-12-28T12:23:39.0682947Z Starting download of artifact to: /home/runner/work/lrc-s7-lean-replay/lrc-s7-lean-replay/out/in
+final	Run actions/download-artifact@v4	2026-12-28T12:23:39.0800255Z Redirecting to blob download url: https://productionresultssa15.blob.core.windows.net/actions-results/710ef941-917e-413a-8d10-67bfab220d4d/workflow-job-run-05fa576a-6961-5a9c-bd98-accbb4adb8b9/artifacts/864143ac3149420dd0d8645500314b76728372a7a59820f35cec37afbab77a1c.zip
+final	Run actions/download-artifact@v4	2026-12-28T12:23:39.0801901Z Starting download of artifact to: /home/runner/work/lrc-s7-lean-replay/lrc-s7-lean-replay/out/in
+final	Run actions/download-artifact@v4	2026-12-28T12:23:39.0831588Z Redirecting to blob download url: https://productionresultssa15.blob.core.windows.net/actions-results/710ef941-917e-413a-8d10-67bfab220d4d/workflow-job-run-7e11b67d-813a-5cd9-9837-3a664c15f948/artifacts/3722a0ef5c18b55561047ca92f69993a28156864e056f0d9a2b2fd6d19626ec9.zip
+final	Run actions/download-artifact@v4	2026-12-28T12:23:39.0833527Z Starting download of artifact to: /home/runner/work/lrc-s7-lean-replay/lrc-s7-lean-replay/out/in
+final	Run actions/download-artifact@v4	2026-12-28T12:23:39.1064251Z (node:2697) [DEP0005] DeprecationWarning: Buffer() is deprecated due to security and usability issues. Please use the Buffer.alloc(), Buffer.allocUnsafe(), or Buffer.from() methods instead.
+final	Run actions/download-artifact@v4	2026-12-28T12:23:39.1105703Z SHA256 digest of downloaded artifact is f9529cbeac6d30491c74a171c87a3dbdef7ba6955b445011b8237b589c21b6e1
+final	Run actions/download-artifact@v4	2026-12-28T12:23:39.1106386Z Artifact download completed successfully.
+final	Run actions/download-artifact@v4	2026-12-28T12:23:39.2451565Z SHA256 digest of downloaded artifact is cb83d80e65ee2d966b6a4ad5cf9ac96bcec44b30d319a2e2600a69e17e81e50e
+final	Run actions/download-artifact@v4	2026-12-28T12:23:39.2453015Z Artifact download completed successfully.
+final	Run actions/download-artifact@v4	2026-12-28T12:23:39.2460322Z SHA256 digest of downloaded artifact is 26d46513c067147af28417b8bc640fbf822b6581f7ee7ca634790df4f665ef0c
+final	Run actions/download-artifact@v4	2026-12-28T12:23:39.2461175Z Artifact download completed successfully.
+final	Run actions/download-artifact@v4	2026-12-28T12:23:39.2487957Z SHA256 digest of downloaded artifact is f22e39be7fccecdeba4e17eee69976f553d6626d26d284c2b5b97bc813f33800
+final	Run actions/download-artifact@v4	2026-12-28T12:23:39.2488706Z Artifact download completed successfully.
+final	Run actions/download-artifact@v4	2026-12-28T12:23:39.2624498Z SHA256 digest of downloaded artifact is 8f513faee7d9d26af4ad4265f96b9347dda2d60bd03efed3495bd06292a48c55
+final	Run actions/download-artifact@v4	2026-12-28T12:23:39.2625534Z Artifact download completed successfully.
+final	Run actions/download-artifact@v4	2026-12-28T12:23:39.2626978Z SHA256 digest of downloaded artifact is 8d064b2144c166c058d765d25cc69ab337a50fd7cef12028200cb8f5d63c5f7a
+final	Run actions/download-artifact@v4	2026-12-28T12:23:39.2628228Z Artifact download completed successfully.
+final	Run actions/download-artifact@v4	2026-12-28T12:23:39.2629245Z SHA256 digest of downloaded artifact is 31c6eda984db4eacc20c894362e7415df5fac576c75aeb5d19098ffb320b6e0a
+final	Run actions/download-artifact@v4	2026-12-28T12:23:39.2630243Z Artifact download completed successfully.
+final	Run actions/download-artifact@v4	2026-12-28T12:23:39.2631142Z SHA256 digest of downloaded artifact is fd7452738afd1fdbbff7dd701e286288c9a3a7a00692c34399ac5887b00f44a7
+final	Run actions/download-artifact@v4	2026-12-28T12:23:39.2631925Z Artifact download completed successfully.
+final	Run actions/download-artifact@v4	2026-12-28T12:23:39.2657773Z SHA256 digest of downloaded artifact is 9624e0d6758401e9d87d3fc3b24e375f4e3e120d622f2c0ec8c97c677dbd6e42
+final	Run actions/download-artifact@v4	2026-12-28T12:23:39.2658478Z Artifact download completed successfully.
+final	Run actions/download-artifact@v4	2026-12-28T12:23:39.2684234Z SHA256 digest of downloaded artifact is 6153e41e112edac1d76074996eaff179bb2580f70161461c3f5651f09e5db0a8
+final	Run actions/download-artifact@v4	2026-12-28T12:23:39.2684783Z Artifact download completed successfully.
+final	Run actions/download-artifact@v4	2026-12-28T12:23:39.2760503Z SHA256 digest of downloaded artifact is aba1cb44d6c8d23ebbb923384f841bdb06aace4dad1def3cfcf4b14c3a564a46
+final	Run actions/download-artifact@v4	2026-12-28T12:23:39.2761379Z Artifact download completed successfully.
+final	Run actions/download-artifact@v4	2026-12-28T12:23:39.2869968Z SHA256 digest of downloaded artifact is c5b7f0615493399967aa11c3cca3d2f842badfcd5ce53e7530b776ef6051b7de
+final	Run actions/download-artifact@v4	2026-12-28T12:23:39.2870804Z Artifact download completed successfully.
+final	Run actions/download-artifact@v4	2026-12-28T12:23:39.2905970Z Redirecting to blob download url: https://productionresultssa15.blob.core.windows.net/actions-results/710ef941-917e-413a-8d10-67bfab220d4d/workflow-job-run-49a55da6-bf9a-5246-85aa-e8c49adabc7e/artifacts/1c4cae44dffc8212cdd096833c872fc2acfc78e7d72019d283229fd28e3dbf9c.zip
+final	Run actions/download-artifact@v4	2026-12-28T12:23:39.2907204Z Starting download of artifact to: /home/runner/work/lrc-s7-lean-replay/lrc-s7-lean-replay/out/in
+final	Run actions/download-artifact@v4	2026-12-28T12:23:39.2947792Z SHA256 digest of downloaded artifact is 8fd1016bde19d2b07512ffce8ce92cc0fc20ef2ac898d68b086e3950fb027a89
+final	Run actions/download-artifact@v4	2026-12-28T12:23:39.2948359Z Artifact download completed successfully.
+final	Run actions/download-artifact@v4	2026-12-28T12:23:39.3102927Z SHA256 digest of downloaded artifact is fe4e2b7206401304cd2f8e5e08d98ece4d721082a8b884be36334e11e89b3501
+final	Run actions/download-artifact@v4	2026-12-28T12:23:39.3103574Z Artifact download completed successfully.
+final	Run actions/download-artifact@v4	2026-12-28T12:23:39.3241540Z SHA256 digest of downloaded artifact is 11a2986edd64a9758c8b20946e7e7670325bc88409eefb842db3760c8dc536af
+final	Run actions/download-artifact@v4	2026-12-28T12:23:39.3242175Z Artifact download completed successfully.
+final	Run actions/download-artifact@v4	2026-12-28T12:23:39.3420618Z SHA256 digest of downloaded artifact is 173d8fb28a0dd65cf655b218387e73b0f587724515a4aa89236b27896585d743
+final	Run actions/download-artifact@v4	2026-12-28T12:23:39.3421218Z Artifact download completed successfully.
+final	Run actions/download-artifact@v4	2026-12-28T12:23:39.3421573Z Total of 16 artifact(s) downloaded
+final	Run actions/download-artifact@v4	2026-12-28T12:23:39.3425412Z Download artifact has finished successfully
+final	unpack, check ledger, assemble, axioms	﻿2026-12-28T12:23:39.4410930Z ##[group]Run tar -xf out/in/oleans-base.tar && tar -xf out/in/plans.tar
+final	unpack, check ledger, assemble, axioms	2026-12-28T12:23:39.4411504Z ^[[36;1mtar -xf out/in/oleans-base.tar && tar -xf out/in/plans.tar^[[0m
+final	unpack, check ledger, assemble, axioms	2026-12-28T12:23:39.4411962Z ^[[36;1mfor t in out/in/oleans-chunk*.tar; do tar -xf "$t"; rm "$t"; done^[[0m
+final	unpack, check ledger, assemble, axioms	2026-12-28T12:23:39.4412405Z ^[[36;1mif [ "finalonly" = rehearsal ]; then export S7_TEST=1; fi^[[0m
+final	unpack, check ledger, assemble, axioms	2026-12-28T12:23:39.4412788Z ^[[36;1mexport LEDGER_RUN="52160712006,52257337544"^[[0m
+final	unpack, check ledger, assemble, axioms	2026-12-28T12:23:39.4413160Z ^[[36;1mscripts/ci/final.sh asm^[[0m
+final	unpack, check ledger, assemble, axioms	2026-12-28T12:23:39.4437636Z shell: /usr/bin/bash -e {0}
+final	unpack, check ledger, assemble, axioms	2026-12-28T12:23:39.4437967Z env:
+final	unpack, check ledger, assemble, axioms	2026-12-28T12:23:39.4440561Z   GH_TOKEN: ***
+final	unpack, check ledger, assemble, axioms	2026-12-28T12:23:39.4440897Z   STREAMS_TAG: streams-v1
+final	unpack, check ledger, assemble, axioms	2026-12-28T12:23:39.4441177Z   TESTFLAG: 
+final	unpack, check ledger, assemble, axioms	2026-12-28T12:23:39.4441433Z ##[endgroup]
+final	unpack, check ledger, assemble, axioms	2026-12-28T12:23:40.1963735Z ledger: all 6302 parts kernel-checked in this run; sources and oleans match their ledger hashes
+final	unpack, check ledger, assemble, axioms	2026-12-28T12:23:41.0748726Z streams T7_U_W26433d17672_L1d1_H3d2: OK (6 files)
+final	unpack, check ledger, assemble, axioms	2026-12-28T12:24:02.2293797Z mutated rowidx 0 pos 41 0 -> 1
+final	unpack, check ledger, assemble, axioms	2026-12-28T12:24:02.2467687Z mutated leafrow 0 pos 12 6 -> 7
+final	unpack, check ledger, assemble, axioms	2026-12-28T12:24:02.2636905Z mutated dom 0 pos 33 3 -> 4
+final	unpack, check ledger, assemble, axioms	2026-12-28T12:24:02.2802553Z mutated local 0 pos 9 1 -> 2
+final	unpack, check ledger, assemble, axioms	2026-12-28T12:24:02.3082277Z mutated global 0 pos 9 1 -> 2
+final	unpack, check ledger, assemble, axioms	2026-12-28T12:24:02.3267376Z mutated lid 0 pos 1954 10 -> 11
+final	unpack, check ledger, assemble, axioms	2026-12-28T12:24:02.3432446Z mutated facttag 0 pos 38 0 -> 1
+final	unpack, check ledger, assemble, axioms	2026-12-28T12:24:02.3594397Z mutated split 0 pos 0 0 -> h:=-h
+final	unpack, check ledger, assemble, axioms	2026-12-28T12:24:02.3757579Z mutated local 0 pos 9 1 -> 99999
+final	unpack, check ledger, assemble, axioms	2026-12-28T12:24:02.4034367Z mutated global 0 pos 9 1 -> 99999
+final	unpack, check ledger, assemble, axioms	2026-12-28T12:24:02.4060571Z mutated multz slice 2 zeroed 2 multipliers
+final	unpack, check ledger, assemble, axioms	2026-12-28T12:24:02.4060971Z positives=4
+final	unpack, check ledger, assemble, axioms	2026-12-28T12:24:02.4061296Z controls=12
+final	unpack, check ledger, assemble, axioms	2026-12-28T12:24:07.6527916Z POS CtlG.pos0: slice 320 chkSlice = true, tokens 87, kernel 24 ms
+final	unpack, check ledger, assemble, axioms	2026-12-28T12:24:07.6528619Z POS CtlG.pos1: slice 0 chkSlice = true, tokens 12, kernel 8 ms
+final	unpack, check ledger, assemble, axioms	2026-12-28T12:24:07.6529055Z POS CtlG.pos2: slice 2 chkSlice = true, tokens 179, kernel 22 ms
+final	unpack, check ledger, assemble, axioms	2026-12-28T12:24:07.6529544Z POS CtlG.pos3: slice 17 chkSlice = true, tokens 2857, kernel 207 ms
+final	unpack, check ledger, assemble, axioms	2026-12-28T12:24:07.6530002Z NEG CtlG.multz: slice 2 chkSlice = false, tokens 179, kernel 11 ms
+final	unpack, check ledger, assemble, axioms	2026-12-28T12:24:07.6530480Z NEG CtlG.rowidx: slice 2 chkSlice = false, tokens 179, kernel 10 ms
+final	unpack, check ledger, assemble, axioms	2026-12-28T12:24:07.6530924Z NEG CtlG.leafrow: slice 2 chkSlice = false, tokens 179, kernel 10 ms
+final	unpack, check ledger, assemble, axioms	2026-12-28T12:24:07.6531353Z NEG CtlG.dom: slice 2 chkSlice = false, tokens 179, kernel 9 ms
+final	unpack, check ledger, assemble, axioms	2026-12-28T12:24:07.6531758Z NEG CtlG.local: slice 0 chkSlice = false, tokens 12, kernel 2 ms
+final	unpack, check ledger, assemble, axioms	2026-12-28T12:24:07.6532185Z NEG CtlG.global: slice 320 chkSlice = false, tokens 87, kernel 2 ms
+final	unpack, check ledger, assemble, axioms	2026-12-28T12:24:07.6532596Z NEG CtlG.lid: slice 17 chkSlice = false, tokens 2857, kernel 139 ms
+final	unpack, check ledger, assemble, axioms	2026-12-28T12:24:07.6533018Z NEG CtlG.facttag: slice 2 chkSlice = false, tokens 179, kernel 11 ms
+final	unpack, check ledger, assemble, axioms	2026-12-28T12:24:07.6533457Z NEG CtlG.split: slice 0 chkSlice = false, tokens 12, kernel 2 ms
+final	unpack, check ledger, assemble, axioms	2026-12-28T12:24:07.6533904Z NEG CtlG.localoor: slice 0 chkSlice = false, tokens 12, kernel 2 ms
+final	unpack, check ledger, assemble, axioms	2026-12-28T12:24:07.6534746Z NEG CtlG.globaloor: slice 320 chkSlice = false, tokens 87, kernel 2 ms
+final	unpack, check ledger, assemble, axioms	2026-12-28T12:24:07.6535191Z NEG CtlG.backward: slice 320 chkSlice = false, tokens 87, kernel 1 ms
+final	unpack, check ledger, assemble, axioms	2026-12-28T12:24:07.6547404Z CONTROLS PASS: 12 corrupted slices rejected by the kernel, 4 untouched slices accepted
+final	unpack, check ledger, assemble, axioms	2026-12-28T12:24:29.8819324Z closure file check: 0 lines not OK (expected 0)
+final	unpack, check ledger, assemble, axioms	2026-12-28T12:24:33.8618657Z [1/52] LRSpectrumFull.Delta5.WorstTime.S7R.E.T7_U_W26433d17672_L1d1_H3d2.Asm ok wall=0.22s peak=428MB
+final	unpack, check ledger, assemble, axioms	2026-12-28T12:24:34.0872598Z [2/52] LRSpectrumFull.Delta5.WorstTime.S7R.E.T7_U_W26433d17672_L3d2_H2d1.Asm ok wall=0.21s peak=429MB
+final	unpack, check ledger, assemble, axioms	2026-12-28T12:24:34.3387251Z [3/52] LRSpectrumFull.Delta5.WorstTime.S7R.E.T7_U_W26433d17672_L2d1_H5d2.Asm ok wall=0.24s peak=437MB
+final	unpack, check ledger, assemble, axioms	2026-12-28T12:24:34.6294560Z [4/52] LRSpectrumFull.Delta5.WorstTime.S7R.E.T7_U_W26433d17672_L5d2_H3d1.Asm ok wall=0.28s peak=444MB
+final	unpack, check ledger, assemble, axioms	2026-12-28T12:24:34.8564246Z [5/52] LRSpectrumFull.Delta5.WorstTime.S7R.E.T7_U_W26433d17672_L3d1_H13d4_C3x2d1.Asm ok wall=0.21s peak=428MB
+final	unpack, check ledger, assemble, axioms	2026-12-28T12:24:35.0745903Z [6/52] LRSpectrumFull.Delta5.WorstTime.S7R.E.T7_U_W26433d17672_L13d4_H7d2_C3x2d1.Asm ok wall=0.21s peak=428MB
+final	unpack, check ledger, assemble, axioms	2026-12-28T12:24:35.2975472Z [7/52] LRSpectrumFull.Delta5.WorstTime.S7R.E.T7_U_W26433d17672_L7d2_H15d4_C3x2d1.Asm ok wall=0.21s peak=428MB
+final	unpack, check ledger, assemble, axioms	2026-12-28T12:24:35.5183855Z [8/52] LRSpectrumFull.Delta5.WorstTime.S7R.E.T7_U_W26433d17672_L15d4_H4d1_C3x2d1.Asm ok wall=0.21s peak=426MB
+final	unpack, check ledger, assemble, axioms	2026-12-28T12:24:35.7479326Z [9/52] LRSpectrumFull.Delta5.WorstTime.S7R.E.T7_U_W26433d17672_L4d1_H17d4_C3x2d1.Asm ok wall=0.22s peak=428MB
+final	unpack, check ledger, assemble, axioms	2026-12-28T12:24:35.9756256Z [10/52] LRSpectrumFull.Delta5.WorstTime.S7R.E.T7_U_W26433d17672_L17d4_H9d2_C3x2d1.Asm ok wall=0.22s peak=428MB
+final	unpack, check ledger, assemble, axioms	2026-12-28T12:24:36.2021489Z [11/52] LRSpectrumFull.Delta5.WorstTime.S7R.E.T7_U_W26433d17672_L9d2_H19d4_C3x2d1.Asm ok wall=0.21s peak=428MB
+final	unpack, check ledger, assemble, axioms	2026-12-28T12:24:36.4330223Z [12/52] LRSpectrumFull.Delta5.WorstTime.S7R.E.T7_U_W26433d17672_L19d4_H5d1_C3x2d1.Asm ok wall=0.22s peak=428MB
+final	unpack, check ledger, assemble, axioms	2026-12-28T12:24:36.6606668Z [13/52] LRSpectrumFull.Delta5.WorstTime.S7R.E.T7_U_W26433d17672_L3d1_H13d4_O3x22d1.Asm ok wall=0.21s peak=428MB
+final	unpack, check ledger, assemble, axioms	2026-12-28T12:24:36.9107550Z [14/52] LRSpectrumFull.Delta5.WorstTime.S7R.E.T7_U_W26433d17672_L13d4_H7d2_O3x22d1.Asm ok wall=0.21s peak=428MB
+final	unpack, check ledger, assemble, axioms	2026-12-28T12:24:37.1629039Z [15/52] LRSpectrumFull.Delta5.WorstTime.S7R.E.T7_U_W26433d17672_L7d2_H15d4_O3x34d1.Asm ok wall=0.21s peak=428MB
+final	unpack, check ledger, assemble, axioms	2026-12-28T12:24:37.4168383Z [16/52] LRSpectrumFull.Delta5.WorstTime.S7R.E.T7_U_W26433d17672_L15d4_H4d1_O3x36d1.Asm ok wall=0.22s peak=422MB
+final	unpack, check ledger, assemble, axioms	2026-12-28T12:24:37.7542875Z [17/52] LRSpectrumFull.Delta5.WorstTime.S7R.E.T7Z_A3d1_B13d4_N2d1_M8d1.Asm ok wall=0.21s peak=428MB
+final	unpack, check ledger, assemble, axioms	2026-12-28T12:24:38.0921246Z [18/52] LRSpectrumFull.Delta5.WorstTime.S7R.E.T7Z_A3d1_B13d4_N8d1_M11d1.Asm ok wall=0.22s peak=428MB
+final	unpack, check ledger, assemble, axioms	2026-12-28T12:24:38.3605045Z [19/52] LRSpectrumFull.Delta5.WorstTime.S7R.E.T7Z_A3d1_B13d4_N11d1_M14d1.Asm ok wall=0.24s peak=428MB
+final	unpack, check ledger, assemble, axioms	2026-12-28T12:24:38.6382929Z [20/52] LRSpectrumFull.Delta5.WorstTime.S7R.E.T7Z_A3d1_B13d4_N14d1_M18d1.Asm ok wall=0.22s peak=426MB
+final	unpack, check ledger, assemble, axioms	2026-12-28T12:24:38.9032551Z [21/52] LRSpectrumFull.Delta5.WorstTime.S7R.E.T7Z_A3d1_B13d4_N18d1_M22d1.Asm ok wall=0.23s peak=428MB
+final	unpack, check ledger, assemble, axioms	2026-12-28T12:24:39.1933590Z [22/52] LRSpectrumFull.Delta5.WorstTime.S7R.E.T7Z_A13d4_B7d2_N2d1_M8d1.Asm ok wall=0.23s peak=426MB
+final	unpack, check ledger, assemble, axioms	2026-12-28T12:24:39.4671684Z [23/52] LRSpectrumFull.Delta5.WorstTime.S7R.E.T7Z_A13d4_B7d2_N8d1_M11d1.Asm ok wall=0.24s peak=428MB
+final	unpack, check ledger, assemble, axioms	2026-12-28T12:24:39.7302216Z [24/52] LRSpectrumFull.Delta5.WorstTime.S7R.E.T7Z_A13d4_B7d2_N11d1_M14d1.Asm ok wall=0.24s peak=428MB
+final	unpack, check ledger, assemble, axioms	2026-12-28T12:24:40.0340744Z [25/52] LRSpectrumFull.Delta5.WorstTime.S7R.E.T7Z_A13d4_B7d2_N14d1_M18d1.Asm ok wall=0.23s peak=428MB
+final	unpack, check ledger, assemble, axioms	2026-12-28T12:24:40.3692040Z [26/52] LRSpectrumFull.Delta5.WorstTime.S7R.E.T7Z_A13d4_B7d2_N18d1_M22d1.Asm ok wall=0.22s peak=428MB
+final	unpack, check ledger, assemble, axioms	2026-12-28T12:24:40.6057732Z [27/52] LRSpectrumFull.Delta5.WorstTime.S7R.E.T7Z_A7d2_B15d4_N2d1_M13d1.Asm ok wall=0.22s peak=428MB
+final	unpack, check ledger, assemble, axioms	2026-12-28T12:24:40.8577284Z [28/52] LRSpectrumFull.Delta5.WorstTime.S7R.E.T7Z_A7d2_B15d4_N13d1_M16d1.Asm ok wall=0.21s peak=428MB
+final	unpack, check ledger, assemble, axioms	2026-12-28T12:24:41.1981846Z [29/52] LRSpectrumFull.Delta5.WorstTime.S7R.E.T7Z_A7d2_B15d4_N16d1_M19d1.Asm ok wall=0.22s peak=428MB
+final	unpack, check ledger, assemble, axioms	2026-12-28T12:24:41.4287516Z [30/52] LRSpectrumFull.Delta5.WorstTime.S7R.E.T7Z_A7d2_B15d4_N19d1_M22d1.Asm ok wall=0.21s peak=426MB
+final	unpack, check ledger, assemble, axioms	2026-12-28T12:24:41.6610809Z [31/52] LRSpectrumFull.Delta5.WorstTime.S7R.E.T7Z_A7d2_B15d4_N22d1_M28d1.Asm ok wall=0.21s peak=431MB
+final	unpack, check ledger, assemble, axioms	2026-12-28T12:24:41.9489153Z [32/52] LRSpectrumFull.Delta5.WorstTime.S7R.E.T7Z_A7d2_B15d4_N28d1_M34d1.Asm ok wall=0.22s peak=436MB
+final	unpack, check ledger, assemble, axioms	2026-12-28T12:24:42.2370060Z [33/52] LRSpectrumFull.Delta5.WorstTime.S7R.E.T7Z_A15d4_B4d1_N2d1_M13d1.Asm ok wall=0.22s peak=429MB
+final	unpack, check ledger, assemble, axioms	2026-12-28T12:24:42.5198754Z [34/52] LRSpectrumFull.Delta5.WorstTime.S7R.E.T7Z_A15d4_B4d1_N13d1_M16d1.Asm ok wall=0.23s peak=435MB
+final	unpack, check ledger, assemble, axioms	2026-12-28T12:24:42.7783408Z [35/52] LRSpectrumFull.Delta5.WorstTime.S7R.E.T7Z_A15d4_B4d1_N16d1_M19d1.Asm ok wall=0.23s peak=436MB
+final	unpack, check ledger, assemble, axioms	2026-12-28T12:24:43.0417950Z [36/52] LRSpectrumFull.Delta5.WorstTime.S7R.E.T7Z_A15d4_B4d1_N19d1_M22d1.Asm ok wall=0.25s peak=437MB
+final	unpack, check ledger, assemble, axioms	2026-12-28T12:24:43.3001144Z [37/52] LRSpectrumFull.Delta5.WorstTime.S7R.E.T7Z_A15d4_B4d1_N22d1_M25d1.Asm ok wall=0.25s peak=437MB
+final	unpack, check ledger, assemble, axioms	2026-12-28T12:24:43.6075350Z [38/52] LRSpectrumFull.Delta5.WorstTime.S7R.E.T7Z_A15d4_B4d1_N25d1_M27d1.Asm ok wall=0.30s peak=452MB
+final	unpack, check ledger, assemble, axioms	2026-12-28T12:24:44.0151195Z [39/52] LRSpectrumFull.Delta5.WorstTime.S7R.E.T7Z_A15d4_B4d1_N27d1_M29d1.Asm ok wall=0.39s peak=474MB
+final	unpack, check ledger, assemble, axioms	2026-12-28T12:24:44.2390143Z [40/52] LRSpectrumFull.Delta5.WorstTime.S7R.E.T7Z_A15d4_B4d1_N29d1_M36d1.Asm ok wall=0.21s peak=426MB
+final	unpack, check ledger, assemble, axioms	2026-12-28T12:24:44.4687824Z [41/52] LRSpectrumFull.Delta5.WorstTime.S7R.E.T7Z_A4d1_B17d4_N2d1_Mnone.Asm ok wall=0.22s peak=428MB
+final	unpack, check ledger, assemble, axioms	2026-12-28T12:24:44.6888286Z [42/52] LRSpectrumFull.Delta5.WorstTime.S7R.E.T7Z_A17d4_B9d2_N2d1_Mnone.Asm ok wall=0.21s peak=428MB
+final	unpack, check ledger, assemble, axioms	2026-12-28T12:24:44.9128087Z [43/52] LRSpectrumFull.Delta5.WorstTime.S7R.E.T7Z_A9d2_B19d4_N2d1_Mnone.Asm ok wall=0.21s peak=426MB
+final	unpack, check ledger, assemble, axioms	2026-12-28T12:24:45.1346840Z [44/52] LRSpectrumFull.Delta5.WorstTime.S7R.E.T7Z_A19d4_B5d1_N2d1_Mnone.Asm ok wall=0.21s peak=429MB
+final	unpack, check ledger, assemble, axioms	2026-12-28T12:24:45.3627870Z [45/52] LRSpectrumFull.Delta5.WorstTime.S7R.E.T7S_A5d1_B11d2_Mnone.Asm ok wall=0.22s peak=435MB
+final	unpack, check ledger, assemble, axioms	2026-12-28T12:24:45.5816814Z [46/52] LRSpectrumFull.Delta5.WorstTime.S7R.E.T7S_A11d2_B6d1_Mnone.Asm ok wall=0.21s peak=428MB
+final	unpack, check ledger, assemble, axioms	2026-12-28T12:24:45.8115270Z [47/52] LRSpectrumFull.Delta5.WorstTime.S7R.E.T7S_A6d1_B47d7_Mnone.Asm ok wall=0.22s peak=435MB
+final	unpack, check ledger, assemble, axioms	2026-12-28T12:24:46.0335887Z [48/52] LRSpectrumFull.Delta5.WorstTime.S7R.E.T7Z_A47d7_B9d1_Nnone_Mnone.Asm ok wall=0.21s peak=429MB
+final	unpack, check ledger, assemble, axioms	2026-12-28T12:24:46.2604901Z [49/52] LRSpectrumFull.Delta5.WorstTime.S7R.E.T7S_A9d1_B79d7_M89d9.Asm ok wall=0.22s peak=429MB
+final	unpack, check ledger, assemble, axioms	2026-12-28T12:24:54.6006422Z [50/52] LRSpectrumFull.Delta5.WorstTime.S7R.Glue ok wall=8.33s peak=5392MB
+final	unpack, check ledger, assemble, axioms	2026-12-28T12:24:57.3625217Z [51/52] LRSpectrumFull.Delta5.WorstTime.S7R.RFinal ok wall=2.75s peak=4973MB
+final	unpack, check ledger, assemble, axioms	2026-12-28T12:24:59.9255195Z [52/52] LRSpectrumFull.Delta5.WorstTime.S7R.RFinal2 ok wall=2.55s peak=4976MB
+final	unpack, check ledger, assemble, axioms	2026-12-28T12:24:59.9351073Z BUILD PASS asm
+final	unpack, check ledger, assemble, axioms	2026-12-28T12:25:02.9978015Z 'Delta5.WorstTime.S7R.Ck.hunit' depends on axioms: [propext, Classical.choice, Quot.sound]
+final	unpack, check ledger, assemble, axioms	2026-12-28T12:25:02.9978841Z 'Delta5.WorstTime.S7R.Ck.hslab' depends on axioms: [propext, Classical.choice, Quot.sound]
+final	unpack, check ledger, assemble, axioms	2026-12-28T12:25:02.9979440Z 'Delta5.WorstTime.S7R.dubatsS_seven_eq_X_of_lists' depends on axioms: [propext, Classical.choice, Quot.sound]
+final	unpack, check ledger, assemble, axioms	2026-12-28T12:25:02.9980231Z 'Delta5.WorstTime.S7R.dubatsS_seven_eq_X' depends on axioms: [propext, Classical.choice, Quot.sound]
+final	unpack, check ledger, assemble, axioms	2026-12-28T12:25:03.1073698Z FINAL PASS: HUnit and HSlab (49 machine statements) kernel-checked, standard axioms only
+final	Run actions/upload-artifact@v4	﻿2026-12-28T12:25:03.1188241Z ##[group]Run actions/upload-artifact@v4
+final	Run actions/upload-artifact@v4	2026-12-28T12:25:03.1188607Z with:
+final	Run actions/upload-artifact@v4	2026-12-28T12:25:03.1188853Z   name: n7-result
+final	Run actions/upload-artifact@v4	2026-12-28T12:25:03.1189233Z   path: out/ledger-*.tsv
+final	Run actions/upload-artifact@v4	out/in/ledger-*.tsv
+final	Run actions/upload-artifact@v4	out/axioms.txt
+final	Run actions/upload-artifact@v4	out/logs
+final	Run actions/upload-artifact@v4	
+final	Run actions/upload-artifact@v4	2026-12-28T12:25:03.1189618Z   overwrite: true
+final	Run actions/upload-artifact@v4	2026-12-28T12:25:03.1189874Z   retention-days: 90
+final	Run actions/upload-artifact@v4	2026-12-28T12:25:03.1190171Z   if-no-files-found: warn
+final	Run actions/upload-artifact@v4	2026-12-28T12:25:03.1190450Z   compression-level: 6
+final	Run actions/upload-artifact@v4	2026-12-28T12:25:03.1190920Z   include-hidden-files: false
+final	Run actions/upload-artifact@v4	2026-12-28T12:25:03.1191429Z env:
+final	Run actions/upload-artifact@v4	2026-12-28T12:25:03.1194160Z   GH_TOKEN: ***
+final	Run actions/upload-artifact@v4	2026-12-28T12:25:03.1194521Z   STREAMS_TAG: streams-v1
+final	Run actions/upload-artifact@v4	2026-12-28T12:25:03.1194858Z   TESTFLAG: 
+final	Run actions/upload-artifact@v4	2026-12-28T12:25:03.1195144Z ##[endgroup]
+final	Run actions/upload-artifact@v4	2026-12-28T12:25:03.2995883Z (node:4193) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+final	Run actions/upload-artifact@v4	2026-12-28T12:25:03.2996926Z (Use `node --trace-deprecation ...` to show where the warning was created)
+final	Run actions/upload-artifact@v4	2026-12-28T12:25:03.3259036Z With the provided path, there will be 106 files uploaded
+final	Run actions/upload-artifact@v4	2026-12-28T12:25:03.5851894Z Artifact name is valid!
+final	Run actions/upload-artifact@v4	2026-12-28T12:25:03.5852502Z Root directory input is valid!
+final	Run actions/upload-artifact@v4	2026-12-28T12:25:03.8203578Z Beginning upload of artifact content to blob storage
+final	Run actions/upload-artifact@v4	2026-12-28T12:25:03.9831804Z (node:4193) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+final	Run actions/upload-artifact@v4	2026-12-28T12:25:04.5077324Z Uploaded bytes 1656874
+final	Run actions/upload-artifact@v4	2026-12-28T12:25:04.5632784Z Finished uploading artifact content to blob storage!
+final	Run actions/upload-artifact@v4	2026-12-28T12:25:04.5633926Z SHA256 digest of uploaded artifact zip is 53759bfc6f136b2cad8e375d296d93e102410b9ae983e9045bc4d34fc898b2ed
+final	Run actions/upload-artifact@v4	2026-12-28T12:25:04.5634501Z Finalizing artifact upload
+final	Run actions/upload-artifact@v4	2026-12-28T12:25:04.9493192Z Artifact n7-result.zip successfully finalized. Artifact ID 18049571696
+final	Run actions/upload-artifact@v4	2026-12-28T12:25:04.9493955Z Artifact n7-result has been successfully uploaded! Final size is 1656874 bytes. Artifact ID is 18049571696
+final	Run actions/upload-artifact@v4	2026-12-28T12:25:04.9498359Z Artifact download URL: https://github.com/ElVec1o/lrc-s7-lean-replay/actions/runs/52293637132/artifacts/18049571696
+final	Post Run actions/checkout@v4	﻿2026-12-28T12:25:04.9662591Z Post job cleanup.
+final	Post Run actions/checkout@v4	2026-12-28T12:25:05.0423998Z [command]/usr/bin/git version
+final	Post Run actions/checkout@v4	2026-12-28T12:25:05.0456115Z git version 2.56.1
+final	Post Run actions/checkout@v4	2026-12-28T12:25:05.0517570Z Temporarily overriding HOME='/home/runner/work/_temp/2112ca74-676a-4435-b949-ac2655d938fb' before making global git config changes
+final	Post Run actions/checkout@v4	2026-12-28T12:25:05.0518666Z Adding repository directory to the temporary git global config as a safe directory
+final	Post Run actions/checkout@v4	2026-12-28T12:25:05.0522515Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/lrc-s7-lean-replay/lrc-s7-lean-replay
+final	Post Run actions/checkout@v4	2026-12-28T12:25:05.0556205Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+final	Post Run actions/checkout@v4	2026-12-28T12:25:05.0583336Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+final	Post Run actions/checkout@v4	2026-12-28T12:25:05.0809557Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+final	Post Run actions/checkout@v4	2026-12-28T12:25:05.0830002Z http.https://github.com/.extraheader
+final	Post Run actions/checkout@v4	2026-12-28T12:25:05.0838770Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+final	Post Run actions/checkout@v4	2026-12-28T12:25:05.0867474Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+final	Post Run actions/checkout@v4	2026-12-28T12:25:05.1045276Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+final	Post Run actions/checkout@v4	2026-12-28T12:25:05.1071367Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+final	Complete job	﻿2026-12-28T12:25:05.1359802Z Cleaning up orphan processes
+final	Complete job	2026-12-28T12:25:05.1743148Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/download-artifact@v4, actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

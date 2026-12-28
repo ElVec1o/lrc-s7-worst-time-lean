@@ -1,0 +1,215 @@
+# SPDX-License-Identifier: CC-BY-4.0
+# Lean kernel replay of the 49 machine statements (HUnit, HSlab) behind the conditional S_7 <= 26433/17672.
+# Layers:  base (streams, plan, generated modules, base Lean modules)
+#          -> chunk-N (parts of the plan, regenerated from the hash-pinned certificate streams and kernel-checked, `lean` only, no Mathlib)
+#          -> final (ledger check, assembly modules, glue `hunit`/`hslab`, axiom print).
+# Triggered ONLY by hand.  Mathlib comes from the official cache.  The certificate streams are release assets (tag streams-v1) of this repository.
+# mode rehearsal: the test statement T7Z_A3d1_B13d4_N2d1_M4d1 (6,003 leaves; NOT one of the 49) through base -> one chunk -> final.
+# mode full: all 49 statements.   mode finalonly: reuse the base and chunk artifacts of run `src_run_id` (plumbing of the final job only).
+name: s7-replay
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "rehearsal | full | finalonly"
+        type: choice
+        options: [rehearsal, full, finalonly, rerun]
+        default: rehearsal
+      jobs:
+        description: "number of chunk jobs (full mode, <= 250)"
+        default: "24"
+      lanes:
+        description: "lean processes per chunk job"
+        default: "4"
+      pbudget:
+        description: "leaves per part (plan)"
+        default: "15000"
+      src_run_id:
+        description: "modes finalonly, rerun: run id whose artifacts n7base / n7oleans-chunk-* are reused"
+        default: ""
+      extra_run_id:
+        description: "mode finalonly: run id of a `rerun` run whose n7oleans-chunk-* artifacts are added"
+        default: ""
+      chunk:
+        description: "mode rerun: chunk id to redo"
+        default: "16"
+      nsub:
+        description: "mode rerun: number of single-lane sub-jobs the chunk is split into (<= 32)"
+        default: "16"
+permissions:
+  contents: read
+  actions: read
+env:
+  GH_TOKEN: ${{ github.token }}
+  STREAMS_TAG: streams-v1
+  TESTFLAG: ${{ inputs.mode == 'rehearsal' && 'TEST' || '' }}
+
+jobs:
+  base:
+    if: inputs.mode == 'rehearsal' || inputs.mode == 'full'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 300
+    outputs:
+      chunks: ${{ steps.plan.outputs.chunks }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: scripts/ci/setup.sh
+      - name: streams, generator, plan, generated modules
+        id: plan
+        run: |
+          mkdir -p out
+          scripts/ci/fetch_streams.sh $(python3 -I scripts/ci/stmts.py ids $TESTFLAG)
+          (cd gen && cargo build --release --locked)
+          if [ "${{ inputs.mode }}" = rehearsal ]; then NJ=1; LN=2; else NJ=${{ inputs.jobs }}; LN=${{ inputs.lanes }}; fi
+          scripts/ci/plan.sh streams "$PWD/lean" $NJ $LN ${{ inputs.pbudget }} $TESTFLAG | tee out/plan.log
+          grep '^chunks=' out/plan.log | tail -1 >> "$GITHUB_OUTPUT"
+          bash scripts/ci/lists.sh base > out/base.txt
+      - name: source scan (no sorry / native_decide / axiom / ofReduceBool in hand-written and generated Lean)
+        run: python3 -I scripts/ci/scan.py
+      - run: scripts/ci/build.sh out/base.txt base
+      - name: pack plans and generated sources
+        run: tar -cf out/plans.tar out/stmts.tsv out/plans out/jobs gen/target/release/n6gen lean/LRSpectrumFull/Delta5/WorstTime/S7R/E lean/LRSpectrumFull/Delta5/WorstTime/S7R/Glue.lean
+      - uses: actions/upload-artifact@v4
+        with:
+          name: n7base
+          path: |
+            out/oleans-base.tar
+            out/plans.tar
+            out/ledger-base.tsv
+            out/plan.log
+          overwrite: true
+          retention-days: 30
+
+  chunk:
+    if: inputs.mode == 'rehearsal' || inputs.mode == 'full'
+    needs: base
+    runs-on: ubuntu-24.04
+    timeout-minutes: 345
+    strategy:
+      fail-fast: false
+      max-parallel: 6
+      matrix:
+        chunk: ${{ fromJSON(needs.base.outputs.chunks) }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: scripts/ci/setup.sh core
+      - uses: actions/download-artifact@v4
+        with:
+          name: n7base
+          path: out/in
+      - name: regenerate and kernel-check the parts of this chunk
+        run: |
+          tar -xf out/in/oleans-base.tar && tar -xf out/in/plans.tar && rm out/in/*.tar
+          need=$(cut -f2 out/jobs/job${{ matrix.chunk }}.txt | sort -u)
+          scripts/ci/fetch_streams.sh $need
+          scripts/ci/job.sh ${{ matrix.chunk }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: n7logs-chunk-${{ matrix.chunk }}
+          path: |
+            out/logs
+            out/ledger-chunk*.tsv
+          overwrite: true
+          retention-days: 30
+      - uses: actions/upload-artifact@v4
+        with:
+          name: n7oleans-chunk-${{ matrix.chunk }}
+          path: |
+            out/oleans-chunk*.tar
+            out/ledger-chunk*.tsv
+          overwrite: true
+          retention-days: 30
+
+  rerun:
+    if: inputs.mode == 'rerun'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 345
+    strategy:
+      fail-fast: false
+      max-parallel: 6
+      matrix:
+        sub: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15]
+    steps:
+      - uses: actions/checkout@v4
+      - run: scripts/ci/setup.sh core
+      - uses: actions/download-artifact@v4
+        with:
+          name: n7base
+          path: out/in
+          run-id: ${{ inputs.src_run_id }}
+          github-token: ${{ github.token }}
+      - name: regenerate and kernel-check every NSUB-th part of the chunk (same plan, same certificates, one lane)
+        run: |
+          tar -xf out/in/oleans-base.tar && tar -xf out/in/plans.tar && rm out/in/*.tar
+          CH=${{ inputs.chunk }}; NS=${{ inputs.nsub }}; SUB=${{ matrix.sub }}
+          [ "$SUB" -lt "$NS" ] || { echo "sub $SUB >= nsub $NS: nothing to do"; mkdir -p out/logs; : > out/ledger-chunk-none.tsv; : > out/oleans-chunk-none.tar; exit 0; }
+          ID=$((CH*100+SUB))
+          awk -F'\t' -v s=$SUB -v n=$NS 'BEGIN{OFS="\t"} {if((NR-1)%n==s){$1=0; print}}' out/jobs/job$CH.txt > out/jobs/job$ID.txt
+          scripts/ci/fetch_streams.sh $(cut -f2 out/jobs/job$ID.txt | sort -u)
+          scripts/ci/job.sh $ID
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: n7logs-rerun-${{ matrix.sub }}
+          path: |
+            out/logs
+            out/ledger-chunk*.tsv
+          overwrite: true
+          retention-days: 30
+      - uses: actions/upload-artifact@v4
+        with:
+          name: n7oleans-chunk-rerun-${{ matrix.sub }}
+          path: |
+            out/oleans-chunk*.tar
+            out/ledger-chunk*.tsv
+          overwrite: true
+          retention-days: 30
+
+  final:
+    if: ${{ !cancelled() && (inputs.mode == 'finalonly' || (inputs.mode != 'rerun' && needs.base.result == 'success' && needs.chunk.result == 'success')) }}
+    needs: [base, chunk]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - run: scripts/ci/setup.sh
+      - uses: actions/download-artifact@v4
+        with:
+          name: n7base
+          path: out/in
+          run-id: ${{ inputs.mode == 'finalonly' && inputs.src_run_id || github.run_id }}
+          github-token: ${{ github.token }}
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: n7oleans-chunk-*
+          merge-multiple: true
+          path: out/in
+          run-id: ${{ inputs.mode == 'finalonly' && inputs.src_run_id || github.run_id }}
+          github-token: ${{ github.token }}
+      - uses: actions/download-artifact@v4
+        if: inputs.mode == 'finalonly' && inputs.extra_run_id != ''
+        with:
+          pattern: n7oleans-chunk-rerun-*
+          merge-multiple: true
+          path: out/in
+          run-id: ${{ inputs.extra_run_id }}
+          github-token: ${{ github.token }}
+      - name: unpack, check ledger, assemble, axioms
+        run: |
+          tar -xf out/in/oleans-base.tar && tar -xf out/in/plans.tar
+          for t in out/in/oleans-chunk*.tar; do tar -xf "$t"; rm "$t"; done
+          if [ "${{ inputs.mode }}" = rehearsal ]; then export S7_TEST=1; fi
+          export LEDGER_RUN="${{ inputs.mode == 'finalonly' && format('{0},{1}', inputs.src_run_id, inputs.extra_run_id) || github.run_id }}"
+          scripts/ci/final.sh asm
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: n7-result
+          path: |
+            out/ledger-*.tsv
+            out/in/ledger-*.tsv
+            out/axioms.txt
+            out/logs
+          overwrite: true
+          retention-days: 90
