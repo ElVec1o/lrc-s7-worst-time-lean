@@ -61,4 +61,4 @@ Checking the statement alone is not feasible on a normal machine; use the workfl
 
 ## Licence and citation
 
-Code (Rust, scripts, workflow, Lean sources): Apache-2.0. Text and data: CC-BY-4.0. See `LICENSE.md`, `LICENSES/Apache-2.0.txt`, `CITATION.cff`. The Zenodo record of release v1.0.0 (DOI to be added after the release) archives the source zip; the assets are on the GitHub release of the same tag. Credit Dubats for the sequence `S_k`, and Rifford for the covering numbers `N_k` on which the `N_5` and `N_6` layers rest.
+Code (Rust, scripts, workflow, Lean sources): Apache-2.0. Text and data: CC-BY-4.0. See `LICENSE.md`, `LICENSES/Apache-2.0.txt`, `CITATION.cff`. If you use this record, cite the Zenodo record of release v1.0.0, DOI 10.5281/zenodo.25724702 (concept DOI 10.5281/zenodo.25724701); it archives the source zip; the assets are on the GitHub release of the same tag. Credit Dubats for the sequence `S_k`, and Rifford for the covering numbers `N_k` on which the `N_5` and `N_6` layers rest.

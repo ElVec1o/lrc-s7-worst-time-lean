@@ -12,6 +12,7 @@ authors:
     given-names: Vico
     alias: ElVec1o
 license: Apache-2.0
+doi: 10.5281/zenodo.25724702
 version: 1.0.0
 date-released: 2026-12-29
 repository-code: "https://github.com/ElVec1o/lrc-s7-worst-time-lean"
